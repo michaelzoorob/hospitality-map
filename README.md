@@ -4,6 +4,8 @@ Code and data for a map of how Google's AI Overview answers "Is it very [demonym
 
 The interactive map is at **https://michaelzoorob.github.io/hospitality-map/** (hover over a country to read Google's answer).
 
+I wrote up the results in a Substack post, [Is Hosting Very Lebanese? Yes. Very Finnish? Not Really.](https://michaelzoorob.substack.com/p/is-hosting-very-lebanese-yes-very)
+
 ![World map of Google AI Overview answers](figures/map_world.png)
 
 ## Rebuilding the figures
