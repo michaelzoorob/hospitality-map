@@ -1,0 +1,143 @@
+rank,wgi_country,wgi_index,helped_stranger,donated,volunteered,iso3
+1,Indonesia,74,66,90,65,IDN
+2,Kenya,63,82,56,52,KEN
+3,Singapore,61,75,68,40,SGP
+4,The Gambia,61,78,61,45,GMB
+5,Nigeria,60,81,45,53,NGA
+6,United States of America,59,76,61,39,USA
+7,Ukraine,57,77,67,27,UKR
+8,Australia,54,69,59,34,AUS
+9,United Arab Emirates,54,65,59,37,ARE
+10,Malta,54,56,74,31,MLT
+11,Canada,54,67,60,34,CAN
+12,Liberia,52,80,19,58,LBR
+13,Guinea,52,74,38,43,GIN
+14,Thailand,52,64,67,24,THA
+15,Ireland,51,59,65,29,IRL
+16,Bahrain,51,72,56,26,BHR
+17,New Zealand,51,60,58,34,NZL
+18,Kuwait,51,64,53,35,KWT
+19,Myanmar,50,53,78,20,MMR
+20,Malaysia,50,62,52,36,MYS
+21,Norway,50,53,65,31,NOR
+22,United Kingdom,49,55,67,26,GBR
+23,Israel,49,63,54,28,ISR
+24,Iceland,48,48,71,25,ISL
+25,Netherlands,48,48,64,32,NLD
+26,India,48,65,38,41,IND
+27,Iran,47,69,58,16,IRN
+28,Sri Lanka,47,65,35,42,LKA
+29,Mongolia,47,51,53,38,MNG
+30,The Philippines,47,68,24,48,PHL
+31,Sierra Leone,47,78,26,36,SLE
+32,Austria,46,52,62,24,AUT
+33,Saudi Arabia,46,71,43,24,SAU
+34,Ghana,46,65,34,37,GHA
+35,Russian Federation,45,71,42,23,RUS
+36,Denmark,45,60,51,25,DNK
+37,Germany,45,57,52,27,DEU
+38,Ethiopia,45,66,40,30,ETH
+39,Northern Cyprus,45,71,39,24,
+40,Honduras,45,69,33,33,HND
+41,Chad,44,72,29,33,TCD
+42,Guatemala,44,69,24,39,GTM
+43,Libya,44,72,34,25,LBY
+44,Senegal,44,78,27,26,SEN
+45,Uzbekistan,44,61,52,18,UZB
+46,Sweden,44,58,56,16,SWE
+47,Democratic Republic of the Congo,44,67,29,34,COD
+48,Czech Republic,43,64,42,24,CZE
+49,Hungary,43,76,38,17,HUN
+50,Dominican Republic,43,71,23,35,DOM
+51,Kosovo,43,64,58,8,XKX
+52,Luxembourg,43,49,50,31,LUX
+53,Somalia,43,66,39,24,SOM
+54,Paraguay,43,66,31,32,PRY
+55,Belgium,43,55,48,26,BEL
+56,Madagascar,43,62,25,41,MDG
+57,Cyprus,43,65,40,23,CYP
+58,Nepal,43,53,41,34,NPL
+59,"Taiwan, Province of China",42,63,44,21,TWN
+60,Zambia,42,69,30,28,ZMB
+61,Bosnia and Herzegovina,42,58,57,12,BIH
+62,Tajikistan,42,62,18,47,TJK
+63,Bangladesh,42,81,28,17,BGD
+64,Kyrgyzstan,42,65,39,22,KGZ
+65,Switzerland,42,45,54,27,CHE
+66,Malawi,42,77,17,31,MWI
+67,Mauritania,41,67,27,29,MRT
+68,Venezuela,41,73,19,31,VEN
+69,Costa Rica,40,71,28,22,CRI
+70,Mauritius,40,53,35,33,MUS
+71,Comoros,40,59,21,40,COM
+72,Burkina Faso,40,64,29,27,BFA
+73,Bolivia,40,68,22,30,BOL
+74,Finland,40,55,40,24,FIN
+75,Slovenia,40,49,43,27,SVN
+76,Nicaragua,40,66,25,28,NIC
+77,Uruguay,39,69,31,19,URY
+78,Spain,39,60,39,19,ESP
+79,Peru,39,68,25,25,PER
+80,Hong Kong S.A.R. of China,39,56,42,19,HKG
+81,Mozambique,39,58,21,38,MOZ
+82,Panama,39,65,23,28,PAN
+83,Chile,39,66,33,17,CHL
+84,Estonia,39,55,41,20,EST
+85,Iraq,38,76,27,13,IRQ
+86,Brazil,38,65,29,21,BRA
+87,Niger,38,77,17,21,NER
+88,South Korea,38,53,40,20,KOR
+89,Uganda,38,69,25,18,UGA
+90,Namibia,38,66,18,29,NAM
+91,South Africa,37,65,20,27,ZAF
+92,Albania,37,61,39,11,ALB
+93,Argentina,37,68,22,22,ARG
+94,Republic of the Congo,37,70,16,25,COG
+95,China,37,54,31,26,CHN
+96,Cameroon,37,68,19,23,CMR
+97,El Salvador,37,64,18,28,SLV
+98,Eswatini,37,71,16,23,SWZ
+99,Latvia,36,53,43,12,LVA
+100,France,36,38,41,30,FRA
+101,Italy,36,54,35,19,ITA
+102,Colombia,36,67,18,21,COL
+103,Morocco,36,73,18,16,MAR
+104,Mexico,35,64,22,20,MEX
+105,North Macedonia,34,49,45,9,MKD
+106,Gabon,34,70,16,16,GAB
+107,Laos,34,46,37,18,LAO
+108,Tanzania,33,54,32,13,TZA
+109,Ecuador,33,61,19,19,ECU
+110,Pakistan,33,49,32,18,PAK
+111,Greece,33,63,15,20,GRC
+112,Georgia,33,71,6,21,GEO
+113,Kazakhstan,33,45,41,13,KAZ
+114,Serbia,31,45,43,7,SRB
+115,Palestinian Territories,30,64,16,11,PSE
+116,Cote d'Ivoire,30,58,19,14,CIV
+117,Mali,30,51,14,26,MLI
+118,Zimbabwe,30,60,11,18,ZWE
+119,Azerbaijan,30,63,16,9,AZE
+119,Portugal,30,55,21,13,PRT
+121,Jordan,30,67,14,7,JOR
+122,Türkiye,29,56,22,10,TUR
+123,Botswana,29,70,6,12,BWA
+124,Armenia,29,62,15,11,ARM
+125,Montenegro,29,50,28,9,MNE
+126,Slovakia,29,45,24,17,SVK
+127,Moldova,28,58,15,12,MDA
+128,Egypt,28,72,10,3,EGY
+129,Benin,27,52,14,15,BEN
+130,Vietnam,27,52,14,16,VNM
+131,Lebanon,26,49,21,8,LBN
+132,Romania,26,53,18,6,ROU
+133,Bulgaria,26,48,23,6,BGR
+134,Tunisia,24,55,7,11,TUN
+135,Afghanistan,24,53,10,9,AFG
+136,Togo,24,48,11,13,TGO
+137,Croatia,24,43,17,11,HRV
+138,Yemen,23,52,7,9,YEM
+139,Lithuania,22,41,16,11,LTU
+140,Cambodia,22,28,31,6,KHM
+141,Japan,20,24,17,19,JPN
+142,Poland,15,23,15,7,POL

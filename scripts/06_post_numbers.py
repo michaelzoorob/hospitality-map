@@ -1,4 +1,5 @@
-"""Every number quoted in the Substack post, written to analysis/post_numbers.csv."""
+"""Every number quoted in the Substack post except the World Giving Index table (scripts/17_world_giving.py),
+written to analysis/post_numbers.csv."""
 from pathlib import Path
 
 import numpy as np

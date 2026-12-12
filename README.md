@@ -16,6 +16,7 @@ python scripts/04_map.py              # world map, Europe close-up, and region b
 python scripts/15_sharper_map.py      # week-long question map
 python scripts/12_states_map.py       # U.S. states tile map
 python scripts/16_interactive_map.py  # interactive map (docs/index.html)
+python scripts/17_world_giving.py     # World Giving Index table
 ```
 
 The static figures land in `figures/`. The country outlines are Natural Earth's 1:110m countries (public domain), included in `data/naturalearth_lowres/`. I ran everything with Python 3.14.
@@ -31,7 +32,7 @@ The scripts run in numeric order. `01_countries.py` and `10_states_context.py` d
 | `03_stats.py` | Breakdowns by region, income, Commonwealth, OECD, EU, Arab League, and Muslim-majority status → `analysis/stats_tables.md`, `analysis/group_stats_*.csv` |
 | `04_map.py` | World map, Europe close-up, and region bars → `figures/` |
 | `05_web_data.py` | Retest and wording-pilot tables → `data/retest_coded.csv`, `data/pilot_coded.csv` |
-| `06_post_numbers.py` | Every number quoted in the post → `analysis/post_numbers.csv` |
+| `06_post_numbers.py` | Every number quoted in the post except the World Giving Index table → `analysis/post_numbers.csv` |
 | `09_states_list.py` | States, census regions, 2024 winner, tile positions, and search order → `data/states.csv`, `data/state_search_order.csv` |
 | `10_states_context.py` | 2023 median household income and 2020 population by state → `data/states_context.csv` |
 | `11_states_code.py` | Coding and checks for the states → `data/states_coded.csv`, `analysis/states_stats.md`, `analysis/states_numbers.csv` |
@@ -40,6 +41,7 @@ The scripts run in numeric order. `01_countries.py` and `10_states_context.py` d
 | `14_sharper_code.py` | Coding of the week-long question and comparison with the original → `data/sharper_coded.csv`, `analysis/sharper_stats.md`, `analysis/sharper_numbers.csv` |
 | `15_sharper_map.py` | World map for the week-long question → `figures/map_world_week.png` / `.svg` |
 | `16_interactive_map.py` | Interactive map with both questions and every answer → `docs/index.html` |
+| `17_world_giving.py` | Compares the shares of adults who helped a stranger, donated money, or volunteered in yes-side and no-side countries, raw and controlling for log GDP per capita (Taiwan has no World Bank GDP figure, so the adjusted gaps cover 139 countries). It parses CAF's report again if the PDF is in `data/caf_wgi2024/` → `data/world_giving_index_2024.csv`, `analysis/world_giving.csv`, `figures/table_giving.png` |
 
 ## Data (`data/`)
 
@@ -56,6 +58,7 @@ The scripts run in numeric order. `01_countries.py` and `10_states_context.py` d
 | `states.csv`, `state_search_order.csv`, `states_context.csv` | The 50 states, their search order, income, and population |
 | `states_raw_results.txt`, `states_coded.csv` | The original question for the states |
 | `states_checks_raw.txt`, `states_checks_coded.csv` | State searches repeated with demonyms ("Texan") and with the same wording |
+| `world_giving_index_2024.csv` | Country table from the Charities Aid Foundation's [World Giving Index 2024](https://www.cafonline.org/docs/default-source/inside-giving/wgi/wgi_2024_report.pdf), with the share of adults in 142 countries who told the Gallup World Poll (interviews in 2023) that they had helped a stranger, donated money to charity, or volunteered in the past month. The report itself isn't included here. |
 | `naturalearth_lowres/` | Natural Earth 1:110m country outlines |
 
 ## Coding
