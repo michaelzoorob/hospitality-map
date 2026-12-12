@@ -20,7 +20,9 @@ DESCR = {1: "opens with “Yes”", 2: "“It depends”, “plausible for many 
 
 def main():
     df = pd.read_csv(ROOT / "data" / "sharper_coded.csv")
-    world = m.load_world().merge(df[["iso3", "country", "category"]], on="iso3", how="left")
+    gl = pd.read_csv(ROOT / "data" / "greenland_sharper_coded.csv")  # drawn, not counted
+    shown = pd.concat([df, gl], ignore_index=True)[["iso3", "country", "category"]]
+    world = m.load_world().merge(shown, on="iso3", how="left")
     small = df[df.iso3.isin(m.SMALL)]
     dots = gpd.GeoDataFrame(small[["iso3", "country", "category"]],
                             geometry=[Point(*m.SMALL[i]) for i in small.iso3], crs="EPSG:4326")
@@ -58,7 +60,8 @@ def main():
     fig.text(0.04, 0.025,
              "Query typed into Google in a signed-in Chrome session from New York, Dec. 11, 2026, one search per country "
              "by country name. Countries under ~100k people excluded.\n"
-             "Georgia searched as “the country of Georgia”. Source: Google AI Overviews; coding by the author.",
+             "Georgia searched as “the country of Georgia”. Greenland, a territory of Denmark, searched Dec. 12 and not "
+             "counted. Source: Google AI Overviews; coding by the author.",
              fontsize=7.2, color=m.INK2, linespacing=1.4)
     fig.savefig(m.FIG / "map_world_week.png", dpi=200)
     fig.savefig(m.FIG / "map_world_week.svg")

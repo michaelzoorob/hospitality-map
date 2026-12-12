@@ -143,7 +143,7 @@ __SVG__
 
 <section id="method" class="method">
 <h2>How I did this</h2>
-<p>I ran one search per country, in random order, typing each question into Google in a signed-in Chrome browser in New York on December 11, 2026, and saved the opening of each AI Overview. I included every UN member except the 11 with fewer than about 100,000 people, plus Taiwan, Palestine, and Kosovo.</p>
+<p>I ran one search per country, in random order, typing each question into Google in a signed-in Chrome browser in New York on December 11, 2026, and saved the opening of each AI Overview. I included every UN member except the 11 with fewer than about 100,000 people, plus Taiwan, Palestine, and Kosovo. Greenland, a territory of Denmark, is on the map too (I searched it on December 12), but it isn’t counted.</p>
 <p>I coded the original question's answers by how they open.</p>
 <ul>
 <li><b>Yes.</b> The answer opens with the word “Yes.”</li>
@@ -169,7 +169,7 @@ const D = __DATA__;
 const Q = __QUESTIONS__;
 const DOT = __DOTS__;
 const LABEL = {1: 'Yes', 2: 'Yes-ish', 3: 'No-ish', 4: 'No'};
-const N = Object.keys(D).length;
+const N = Object.values(D).filter(d => !d.x).length;
 const $ = (s) => document.querySelector(s);
 const svg = $('#map'), wrap = $('.mapwrap'), tip = $('#tip');
 const hoverRing = $('#hover-ring'), selRing = $('#sel-ring');
@@ -203,7 +203,7 @@ function ringD(iso) {
 
 function paint() {
   const counts = {1: 0, 2: 0, 3: 0, 4: 0};
-  for (const d of Object.values(D)) counts[d.a[q][0]]++;
+  for (const d of Object.values(D)) if (!d.x) counts[d.a[q][0]]++;
   for (const e of svg.querySelectorAll('#countries path, #dots circle')) {
     const d = D[e.dataset.iso];
     e.setAttribute('class', 'c' + (d ? d.a[q][0] : 0));
@@ -267,7 +267,7 @@ function select(iso, opts) {
 
 function table() {
   const f = +filter.value || 0;
-  const rows = Object.entries(D).filter(([, d]) => !f || d.a[q][0] === f)
+  const rows = Object.entries(D).filter(([, d]) => !d.x && (!f || d.a[q][0] === f))
     .sort((a, b) => a[1].a[q][0] - b[1].a[q][0] || a[1].n.localeCompare(b[1].n));
   rowsEl.replaceChildren(...rows.map(([iso, d]) => {
     const tr = el('tr'), th = el('th'), b = el('button', 'link', d.n);

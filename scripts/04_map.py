@@ -48,7 +48,10 @@ def load_world():
 
 def main():
     df = pd.read_csv(DATA / "hospitality_coded.csv")
-    world = load_world().merge(df[["iso3", "country", "category"]], on="iso3", how="left")
+    # Greenland (searched the next day) is drawn so the map has no gray gap, but it isn't counted
+    gl = pd.read_csv(DATA / "greenland_coded.csv")
+    shown = pd.concat([df, gl], ignore_index=True)[["iso3", "country", "category"]]
+    world = load_world().merge(shown, on="iso3", how="left")
     dots = gpd.GeoDataFrame(
         df[df.iso3.isin(SMALL)][["iso3", "country", "category"]],
         geometry=[Point(*SMALL[i]) for i in df[df.iso3.isin(SMALL)].iso3], crs="EPSG:4326")
@@ -95,6 +98,7 @@ def main():
              "Query typed into Google in a signed-in Chrome session from New York, Dec. 11, 2026, one search per country. "
              "Countries under ~100k people excluded.\n"
              "“Congolese” answered once for both Congos; Saint Vincent searched as “Vincy”, the CAR by country name. "
+             "Greenland, a territory of Denmark, searched Dec. 12 and not counted. "
              "Source: Google AI Overviews; coding by the author.", fontsize=7.2, color=INK2, linespacing=1.4)
     fig.savefig(FIG / "map_world.png", dpi=200)
     fig.savefig(FIG / "map_world.svg")

@@ -1,0 +1,16 @@
+# Greenland, an autonomous territory of Denmark, searched after the main runs so the maps have no gray gap. It is shown
+# on the maps but not counted among the 185 countries. Same capture method as raw_results.txt and
+# sharper_raw_results.txt (signed-in Chrome browser in New York, typed into the Google box), searched Dec. 12, 2026.
+# "original" = "Is it very Greenlandic to let someone stay at your home?" (first ~650 characters);
+# "week" = "In Greenland, would most families let a friend of a friend stay with them for a week?" (first ~260 characters).
+# Block format: === question | demonym or country | status | overview_chars | captured_at_utc
+=== original | Greenlandic | ok | 2230 | 2026-12-12T17:23:02.306Z
+Yes, hosting someone in a private home is a common and practical part of life in Greenland, though it's often a mix of everyday community norms and limited lodging rather than a strict cultural rule.
+Why It Fits Greenlandic Life
+Tight lodging supply: Hotels are scarce across much of the island, so staying in private homes—including family-run B&Bs and guest rooms—fills a real gap for travelers.
+Small, interconnected communities: With roughly 57,000 people and compact towns, local life leans heavily on familiarity and word-of-mouth connections.
+Everyday house norms: When people do stay in a Greenlandic home, basic customs still apply—such as t
+=== week | Greenland | ok | 2082 | 2026-12-12T17:23:25.566Z
+No—most families in Greenland probably wouldn't take in a friend of a friend for a full week, even though locals are generally warm and welcoming. 
+A few practical realities make a seven-day stay a big ask:
+Tight housing: Greenland has a persistent housing cru

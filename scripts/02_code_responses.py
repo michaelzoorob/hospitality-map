@@ -122,9 +122,7 @@ def opener(text, n=6):
     return " ".join(words[:n])
 
 
-def main():
-    raw = parse_raw(DATA / "raw_results.txt")
-    raw = raw[~raw.demonym.isin(["Vincentian", "Central African"])].copy()  # misreads; replaced by re-runs
+def code(raw):
     raw["category"] = raw.demonym.map(CODES).fillna(1).astype(int)
     raw["category_label"] = raw.category.map(LABELS)
     raw["opener"] = raw.text.map(opener)
@@ -141,7 +139,13 @@ def main():
     assert bad2.empty, bad2[["demonym", "opener"]]
     bad4 = raw[(raw.category == 4) & ~raw.text.str.match(r"^(No|Not)\b")]
     assert bad4.empty, bad4[["demonym", "opener"]]
+    return raw
 
+
+def main():
+    raw = parse_raw(DATA / "raw_results.txt")
+    raw = raw[~raw.demonym.isin(["Vincentian", "Central African"])].copy()  # misreads; replaced by re-runs
+    raw = code(raw)
     raw.to_csv(DATA / "responses_coded.csv", index=False)
 
     # country level
@@ -156,11 +160,22 @@ def main():
     df = df.drop(columns=["query"])
     df.to_csv(DATA / "hospitality_coded.csv", index=False)
 
+    # Greenland, an autonomous territory of Denmark, searched the next day so the maps have no gray gap. It is shown
+    # on the maps but not counted among the 185 countries.
+    gl = parse_raw(DATA / "greenland_raw_results.txt")
+    gl = code(gl[gl.run_order == "original"].copy())
+    assert len(gl) == 1
+    gl.insert(0, "country", "Greenland")
+    gl.insert(1, "iso3", "GRL")
+    gl["query_used"] = "Is it very " + gl.demonym + " to let someone stay at your home?"
+    gl.drop(columns=["text", "run_order"]).to_csv(DATA / "greenland_coded.csv", index=False)
+
     print(f"{len(raw)} coded searches, {len(df)} countries")
     print(raw.category_label.value_counts().reindex(LABELS.values()).to_dict())
     print("leaks:", raw.leaked_planning_text.sum(), "| NY mentions:", raw.mentions_new_york.sum(),
           "| not-unique disclaimer in first 2 sentences:", raw.not_unique_disclaimer.sum())
     print(raw.groupby("category_label").not_unique_disclaimer.mean().round(2).to_dict())
+    print("Greenland (shown on the maps, not counted):", gl.category_label.item())
 
 
 if __name__ == "__main__":

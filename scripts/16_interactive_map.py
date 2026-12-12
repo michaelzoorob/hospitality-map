@@ -72,6 +72,15 @@ for qi, df in enumerate([orig, week]):
                       NOTES.get((qi, r["iso3"]), "")]
 assert all(None not in d["a"] for d in data.values())
 
+# Greenland, a territory of Denmark, was searched the next day so the map has no gap. It is on the map and in the
+# country list, but "x" keeps it out of the counts and the table of 185 countries.
+GL_NOTE = "Greenland, a territory of Denmark, was searched on December 12 so the map has no gap. It isn’t counted."
+for qi, f in enumerate(["greenland_coded.csv", "greenland_sharper_coded.csv"]):
+    r = pd.read_csv(ROOT / "data" / f).iloc[0]
+    d = data.setdefault(r["iso3"], {"n": r["country"], "a": [None, None], "x": 1})
+    d["a"][qi] = [int(r["category"]), clean(r["first_two_sentences"]), r["query_used"], GL_NOTE]
+assert None not in data["GRL"]["a"] and sum("x" not in d for d in data.values()) == 185
+
 # every example quoted in the page text has to appear in the answers
 ot = " ".join(orig.first_two_sentences)
 wt = " ".join(week.first_two_sentences)

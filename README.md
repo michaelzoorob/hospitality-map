@@ -28,7 +28,7 @@ The scripts run in numeric order. `01_countries.py` and `10_states_context.py` d
 | Script | What it does |
 |---|---|
 | `01_countries.py` | Country list, demonyms, and group memberships, with World Bank region, income group, population, and GDP per capita → `data/countries.csv`, `data/search_order.csv` |
-| `02_code_responses.py` | Parses the captures and applies the coding → `data/responses_coded.csv`, `data/hospitality_coded.csv` |
+| `02_code_responses.py` | Parses the captures and applies the coding → `data/responses_coded.csv`, `data/hospitality_coded.csv`, `data/greenland_coded.csv` |
 | `03_stats.py` | Breakdowns by region, income, Commonwealth, OECD, EU, Arab League, and Muslim-majority status → `analysis/stats_tables.md`, `analysis/group_stats_*.csv` |
 | `04_map.py` | World map, Europe close-up, and region bars → `figures/` |
 | `05_web_data.py` | Retest and wording-pilot tables → `data/retest_coded.csv`, `data/pilot_coded.csv` |
@@ -38,7 +38,7 @@ The scripts run in numeric order. `01_countries.py` and `10_states_context.py` d
 | `11_states_code.py` | Coding and checks for the states → `data/states_coded.csv`, `analysis/states_stats.md`, `analysis/states_numbers.csv` |
 | `12_states_map.py` | Tile-grid map of the states → `figures/map_states_tiles.png` / `.svg` |
 | `13_sharper_queries.py` | Week-long question list and search order → `data/sharper_search_order.csv` |
-| `14_sharper_code.py` | Coding of the week-long question and comparison with the original → `data/sharper_coded.csv`, `analysis/sharper_stats.md`, `analysis/sharper_numbers.csv` |
+| `14_sharper_code.py` | Coding of the week-long question and comparison with the original → `data/sharper_coded.csv`, `analysis/sharper_stats.md`, `analysis/sharper_numbers.csv`, `data/greenland_sharper_coded.csv` |
 | `15_sharper_map.py` | World map for the week-long question → `figures/map_world_week.png` / `.svg` |
 | `16_interactive_map.py` | Interactive map with both questions and every answer → `docs/index.html` |
 | `17_world_giving.py` | Compares the shares of adults who helped a stranger, donated money, or volunteered in yes-side and no-side countries, and in flat-yes and flat-no countries, raw and controlling for log GDP per capita (Taiwan has no World Bank GDP figure, so the adjusted gaps leave it out). It also checks how much the flat comparison depends on any one flat-no country, and it parses CAF's report again if the PDF is in `data/caf_wgi2024/` → `data/world_giving_index_2024.csv`, `analysis/world_giving.csv`, `figures/giving_gaps.png` |
@@ -59,6 +59,7 @@ The scripts run in numeric order. `01_countries.py` and `10_states_context.py` d
 | `states_raw_results.txt`, `states_coded.csv` | The original question for the states |
 | `states_checks_raw.txt`, `states_checks_coded.csv` | State searches repeated with demonyms ("Texan") and with the same wording |
 | `world_giving_index_2024.csv` | Country table from the Charities Aid Foundation's [World Giving Index 2024](https://www.cafonline.org/docs/default-source/inside-giving/wgi/wgi_2024_report.pdf), with the share of adults in 142 countries who told the Gallup World Poll (interviews in 2023) that they had helped a stranger, donated money to charity, or volunteered in the past month. The report itself isn't included here. |
+| `greenland_raw_results.txt`, `greenland_coded.csv`, `greenland_sharper_coded.csv` | Both questions for Greenland, searched on December 12, 2026 so the maps have no gray gap. Greenland is drawn on the maps but not counted among the 185 countries. |
 | `naturalearth_lowres/` | Natural Earth 1:110m country outlines |
 
 ## Coding
@@ -89,7 +90,7 @@ The states use the state's name as the adjective ("Is it very Texas to let someo
 
 ## How I ran the searches
 
-I ran one search per country (and per state), in random order, typing each question into Google in a signed-in Chrome browser in New York on December 11, 2026, and saved the opening of each AI Overview as text. The countries are every UN member except the 11 with fewer than about 100,000 people, plus Taiwan, Palestine, and Kosovo.
+I ran one search per country (and per state), in random order, typing each question into Google in a signed-in Chrome browser in New York on December 11, 2026, and saved the opening of each AI Overview as text. The countries are every UN member except the 11 with fewer than about 100,000 people, plus Taiwan, Palestine, and Kosovo. Greenland, a territory of Denmark, was searched with both questions on December 12 so the maps have no gray gap, and it's drawn on the maps but not counted.
 
 A few searches needed different wording. In the original question, "Congolese" was searched once and counts for both Congos. Saint Vincent and the Grenadines was searched as "Vincy" because "Vincentian" came back about the St. Vincent de Paul charity, and the Central African Republic was searched by name because "Central African" came back about the whole region. The week-long question uses country names, and because "In Georgia" came back about the U.S. state, I searched "In the country of Georgia" instead (the first capture stays in `data/sharper_raw_results.txt` with status `misread`).
 

@@ -121,6 +121,16 @@ def main():
             "wb_region", "income_group", "continent", "population", "gdp_pc_ppp"]
     df.sort_values("country")[cols].to_csv(DATA / "sharper_coded.csv", index=False)
 
+    # Greenland (see 02_code_responses.py): shown on the week-long map but not counted among the 185 countries
+    gl = c.parse_raw(DATA / "greenland_raw_results.txt").rename(columns={"demonym": "country"})
+    gl = code(gl[gl.run_order == "week"].copy())
+    assert len(gl) == 1
+    gl["iso3"] = "GRL"
+    gl["query_used"] = "In Greenland, would most families let a friend of a friend stay with them for a week?"
+    gl[[k for k in cols if k in gl.columns and k != "run_order"]].to_csv(DATA / "greenland_sharper_coded.csv",
+                                                                      index=False)
+    print("Greenland (shown on the map, not counted):", gl.category_label.item())
+
     # ---- pilot repeat: the same 12 countries were searched with this wording about 3.5 hours earlier
     pilot = pd.read_csv(DATA / "pilot_coded.csv")[["country", "B_label", "B_opener"]]
     rep = pilot.merge(df[["country", "category_label", "opener"]], on="country", validate="1:1")
