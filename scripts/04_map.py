@@ -135,7 +135,7 @@ def main():
                 path_effects=halo, zorder=6)
     fig.text(0.05, 0.962, "Most of northern and western Europe got a no or no-ish answer", fontsize=15, weight="bold",
              color=INK)
-    fig.text(0.05, 0.935, "Same question and scoring as the world map, European countries only.", fontsize=10.5,
+    fig.text(0.05, 0.935, "Same question and scoring as the world map, zoomed in on Europe.", fontsize=10.5,
              color=INK2)
     handles = [Patch(facecolor=COLORS[c], edgecolor="none", label=LABELS[c]) for c in [1, 2, 3, 4]]
     fig.legend(handles=handles, loc="upper left", bbox_to_anchor=(0.045, 0.918), frameon=False, fontsize=9,
