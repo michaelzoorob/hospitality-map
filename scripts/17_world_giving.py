@@ -9,8 +9,9 @@ script rewrites the CSV from it; without the PDF it reads the CSV.
 
 For the original question, countries on the yes side (yes or yes-ish) are compared with countries on the no side
 (no-ish or no), with a difference in means (Welch t-test) and an OLS regression on log GDP per capita with robust (HC1)
-standard errors. Taiwan has no World Bank GDP figure, so the regression has one country fewer.
-Writes analysis/world_giving.csv and the table in the post, figures/table_giving.png.
+standard errors. The same comparison is repeated for flat yes vs flat no, leaving out the hedged answers.
+Taiwan has no World Bank GDP figure, so the regression has one country fewer.
+Writes analysis/world_giving.csv and the figure in the post, figures/giving_gaps.png.
 """
 import re
 import unicodedata
@@ -66,60 +67,82 @@ if PDF.exists():
 wgi = pd.read_csv(WGI)
 df = orig[["country", "iso3", "category", "gdp_pc_ppp"]].merge(wgi[["iso3", *MEASURES]], on="iso3", validate="1:1")
 assert len(df) == 140  # Hong Kong and Northern Cyprus aren't among the 185 countries
-df["yes_side"] = (df.category <= 2).astype(int)
 df["log_gdp"] = np.log(df.gdp_pc_ppp)
 
-rows = []
-for g, label in MEASURES.items():
-    yes, no = df.loc[df.yes_side == 1, g], df.loc[df.yes_side == 0, g]
-    t = stats.ttest_ind(yes, no, equal_var=False)
-    ci = t.confidence_interval()
-    m = smf.ols(f"{g} ~ yes_side + log_gdp", data=df).fit(cov_type="HC1")
-    lo, hi = m.conf_int().loc["yes_side"]
-    rows.append({"measure": label, "n": len(df), "n_yes_side": len(yes), "n_no_side": len(no),
-                 "pct_yes_side": yes.mean(), "pct_no_side": no.mean(), "diff_pts": yes.mean() - no.mean(),
-                 "ci_low": ci.low, "ci_high": ci.high, "p": t.pvalue, "diff_pts_gdp_adj": m.params["yes_side"],
-                 "gdp_adj_ci_low": lo, "gdp_adj_ci_high": hi, "gdp_adj_p": m.pvalues["yes_side"],
-                 "gdp_adj_n": int(m.nobs)})
+
+def compare(d, yes, comparison, measures=MEASURES):
+    """Difference in means (Welch) and OLS on log GDP per capita (HC1), group `yes` minus the rest of `d`."""
+    d = d.assign(yes_group=yes.astype(int))
+    rows = []
+    for g, label in measures.items():
+        a, b = d.loc[d.yes_group == 1, g], d.loc[d.yes_group == 0, g]
+        t = stats.ttest_ind(a, b, equal_var=False)
+        ci = t.confidence_interval()
+        m = smf.ols(f"{g} ~ yes_group + log_gdp", data=d).fit(cov_type="HC1")
+        lo, hi = m.conf_int().loc["yes_group"]
+        rows.append({"comparison": comparison, "measure": label, "n_yes": len(a), "n_no": len(b),
+                     "pct_yes": a.mean(), "pct_no": b.mean(), "diff_pts": a.mean() - b.mean(), "ci_low": ci.low,
+                     "ci_high": ci.high, "p": t.pvalue, "diff_pts_gdp_adj": m.params["yes_group"],
+                     "gdp_adj_ci_low": lo, "gdp_adj_ci_high": hi, "gdp_adj_p": m.pvalues["yes_group"],
+                     "gdp_adj_n": int(m.nobs)})
+    return rows
+
+
+# yes side (yes or yes-ish) vs no side (no-ish or no), and flat yes vs flat no (hedged answers left out)
+flat = df[df.category.isin([1, 4])]
+rows = compare(df, df.category <= 2, "yes side vs no side") + compare(flat, flat.category == 1, "flat yes vs flat no")
+# how much the flat comparison of helping strangers depends on any one flat-no country
+for c in flat.loc[flat.category == 4, "country"]:
+    d = flat[flat.country != c]
+    rows += compare(d, d.category == 1, f"flat yes vs flat no, without {c}", {"helped_stranger": "Helped a stranger"})
 out = pd.DataFrame(rows)
 out.to_csv(ROOT / "analysis" / "world_giving.csv", index=False)
-pd.set_option("display.width", 220)
-print(out.round(3).to_string(index=False))
+pd.set_option("display.width", 240)
+print(out.drop(columns=["ci_low", "ci_high", "gdp_adj_n"]).round(3).to_string(index=False))
 
-# The table in the post
-INK, INK2, RULE = "#191919", "#666666", "#cfcfcf"
+# The figure in the post: a coefficient plot, one panel per comparison
+INK, INK2, GRID, ZERO, SURFACE = "#191919", "#666666", "#e6e6e6", "#a8a8a8", "#ffffff"
+SERIES = [("Raw gap", "diff_pts", "ci_low", "ci_high", "#257de0", "o"),
+          ("Controlling for GDP per capita", "diff_pts_gdp_adj", "gdp_adj_ci_low", "gdp_adj_ci_high", "#f47230", "D")]
+PANELS = {"yes side vs no side": ("Yes side vs no side", "yes or yes-ish ({}) vs no-ish or no ({} countries)"),
+          "flat yes vs flat no": ("Flat yes vs flat no", "yes ({}) vs no ({} countries)")}
 plt.rcParams.update({"font.family": ["Arial", "DejaVu Sans"]})
-
-
-def gap_text(v, p):
-    ps = "p < 0.001" if p < 0.001 else f"p = {p:.2f}" if round(p, 2) >= 0.01 else f"p = {p:.3f}"
-    return f"{v:+.1f} ({ps})".replace("-", "−")
-
-
-tab = out.set_index("measure")
-W, H = 9, 3.7
-Y = lambda inches: 1 - inches / H  # noqa: E731  (positions measured down from the top, in inches)
-fig = plt.figure(figsize=(W, H), dpi=200)
-fig.text(0.02, Y(0.18), "Helping, donating, and volunteering, by the AI’s answer", fontsize=15, weight="bold",
-         color=INK, va="top")
-fig.text(0.02, Y(0.56), "Share of adults who told Gallup they did each in the past month, in countries with a yes or "
-         "yes-ish\nAI Overview answer (yes side) vs a no or no-ish answer (no side)", fontsize=11, color=INK2, va="top",
-         linespacing=1.4)
-COLS = [(0.02, "left"), (0.46, "center"), (0.655, "center"), (0.865, "center")]
-for (x, ha), h in zip(COLS, ["", "Yes side vs no side", "Gap (points)", "Controlling for GDP"]):
-    fig.text(x, Y(1.33), h, fontsize=11.5, weight="bold", color=INK, ha=ha, va="center")
-fig.add_artist(plt.Line2D([0.02, 0.98], [Y(1.58)] * 2, color=RULE, lw=0.9))
-for i, label in enumerate(MEASURES.values()):
-    r = tab.loc[label]
-    cells = [label, f"{r.pct_yes_side:.0f}% vs {r.pct_no_side:.0f}%", gap_text(r.diff_pts, r.p),
-             gap_text(r.diff_pts_gdp_adj, r.gdp_adj_p)]
-    for (x, ha), v in zip(COLS, cells):
-        fig.text(x, Y(1.93 + 0.4 * i), v, fontsize=12, color=INK, ha=ha, va="center")
-fig.add_artist(plt.Line2D([0.02, 0.98], [Y(3.0)] * 2, color=RULE, lw=0.9))
-fig.text(0.02, Y(3.16), f"Source: Charities Aid Foundation, World Giving Index 2024 (Gallup World Poll, 2023), "
-         f"{len(df)} countries; Google AI Overviews, Dec. 11, 2026.\nGaps in percentage points. "
-         "Controlling for GDP uses a regression on log GDP per capita (World Bank, PPP) with robust standard errors.",
-         fontsize=8, color=INK2, va="top", linespacing=1.5)
-fig.savefig(ROOT / "figures" / "table_giving.png", dpi=200)
+fig, axes = plt.subplots(1, 2, figsize=(9, 4.6), dpi=200, sharey=True, sharex=True)
+fig.subplots_adjust(left=0.175, right=0.98, top=0.68, bottom=0.215, wspace=0.08)
+labels = list(MEASURES.values())
+for ax, (comp, (head, sub)) in zip(axes, PANELS.items()):
+    t = out[out.comparison == comp].set_index("measure").loc[labels]
+    for k, (name, est, lo, hi, color, marker) in enumerate(SERIES):
+        y = len(labels) - 1 - np.arange(len(labels)) + (0.15 if k == 0 else -0.15)
+        ax.hlines(y, t[lo], t[hi], color=color, lw=2, capstyle="round", zorder=2)
+        ax.plot(t[est], y, marker, color=color, ms=8.5 if marker == "o" else 7.5, mec=SURFACE, mew=1.5, ls="none",
+                zorder=3, label=name)
+    ax.axvline(0, color=ZERO, lw=1, zorder=1)
+    ax.grid(axis="x", color=GRID, lw=0.8, zorder=0)
+    ax.set_axisbelow(True)
+    for side in ax.spines.values():
+        side.set_visible(False)
+    ax.tick_params(length=0, labelsize=10, labelcolor=INK2)
+    first = t.iloc[0]
+    ax.text(0, 1.13, head, transform=ax.transAxes, fontsize=12, weight="bold", color=INK)
+    ax.text(0, 1.045, sub.format(int(first.n_yes), int(first.n_no)), transform=ax.transAxes, fontsize=9.5, color=INK2)
+    ax.set_xlabel("Gap in percentage points", fontsize=9.5, color=INK2, labelpad=6)
+axes[0].set_yticks(range(len(labels)))
+axes[0].set_yticklabels(labels[::-1], fontsize=11.5, color=INK)
+axes[0].set_ylim(-0.6, len(labels) - 0.4)
+axes[0].set_xlim(-31, 26)
+axes[0].set_xticks([-30, -20, -10, 0, 10, 20])
+axes[0].set_xticklabels(["−30", "−20", "−10", "0", "+10", "+20"])
+fig.text(0.02, 0.952, "Survey-reported generosity by country’s Google AI Search hospitality label", fontsize=15, weight="bold", color=INK)
+fig.text(0.02, 0.89, "Gap in the share of adults who told Gallup they did each in the past month (yes minus no), "
+         "with 95% confidence intervals", fontsize=10.5, color=INK2)
+handles, names = axes[0].get_legend_handles_labels()
+fig.legend(handles, names, loc="upper left", bbox_to_anchor=(0.012, 0.87), ncol=2, frameon=False, fontsize=10,
+           labelcolor=INK, handletextpad=0.4, columnspacing=1.6)
+fig.text(0.02, 0.035, f"Source: Charities Aid Foundation, World Giving Index 2024 (Gallup World Poll, 2023), "
+         f"{len(df)} countries; Google AI Overviews, Dec. 11, 2026. Flat yes vs flat no leaves out the yes-ish and\n"
+         "no-ish answers. Controlling for GDP uses a regression on log GDP per capita (World Bank, PPP) with robust "
+         "standard errors.", fontsize=7.5, color=INK2, linespacing=1.5)
+fig.savefig(ROOT / "figures" / "giving_gaps.png", dpi=200)
 plt.close(fig)
-print("wrote figures/table_giving.png")
+print("wrote figures/giving_gaps.png")

@@ -1,4 +1,4 @@
-"""Every number quoted in the Substack post except the World Giving Index table (scripts/17_world_giving.py),
+"""Every number quoted in the Substack post except the World Giving Index figure (scripts/17_world_giving.py),
 written to analysis/post_numbers.csv."""
 from pathlib import Path
 
