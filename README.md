@@ -12,7 +12,7 @@ The figures rebuild in under a minute from the coded data in `data/`.
 
 ```bash
 pip install -r requirements.txt
-python scripts/04_map.py              # world map, Europe close-up and region bars
+python scripts/04_map.py              # world map, Europe close-up, and region bars
 python scripts/15_sharper_map.py      # week-long question map
 python scripts/12_states_map.py       # U.S. states tile map
 python scripts/16_interactive_map.py  # interactive map (docs/index.html)
@@ -22,38 +22,38 @@ The static figures land in `figures/`. The country outlines are Natural Earth's 
 
 ## The whole pipeline
 
-The scripts run in numeric order. `01_countries.py` and `10_states_context.py` download World Bank and Wikipedia data, so rerunning them may shift population, income and GDP figures a little. Everything else reads files in this repository.
+The scripts run in numeric order. `01_countries.py` and `10_states_context.py` download World Bank and Wikipedia data, so rerunning them may shift population, income, and GDP figures a little. Everything else reads files in this repository.
 
 | Script | What it does |
 |---|---|
-| `01_countries.py` | Country list, demonyms and group memberships, with World Bank region, income group, population and GDP per capita → `data/countries.csv`, `data/search_order.csv` |
+| `01_countries.py` | Country list, demonyms, and group memberships, with World Bank region, income group, population, and GDP per capita → `data/countries.csv`, `data/search_order.csv` |
 | `02_code_responses.py` | Parses the captures and applies the coding → `data/responses_coded.csv`, `data/hospitality_coded.csv` |
-| `03_stats.py` | Breakdowns by region, income, Commonwealth, OECD, EU, Arab League and Muslim-majority status → `analysis/stats_tables.md`, `analysis/group_stats_*.csv` |
-| `04_map.py` | World map, Europe close-up and region bars → `figures/` |
+| `03_stats.py` | Breakdowns by region, income, Commonwealth, OECD, EU, Arab League, and Muslim-majority status → `analysis/stats_tables.md`, `analysis/group_stats_*.csv` |
+| `04_map.py` | World map, Europe close-up, and region bars → `figures/` |
 | `05_web_data.py` | Retest and wording-pilot tables → `data/retest_coded.csv`, `data/pilot_coded.csv` |
 | `06_post_numbers.py` | Every number quoted in the post → `analysis/post_numbers.csv` |
-| `09_states_list.py` | States, census regions, 2024 winner, tile positions and search order → `data/states.csv`, `data/state_search_order.csv` |
+| `09_states_list.py` | States, census regions, 2024 winner, tile positions, and search order → `data/states.csv`, `data/state_search_order.csv` |
 | `10_states_context.py` | 2023 median household income and 2020 population by state → `data/states_context.csv` |
 | `11_states_code.py` | Coding and checks for the states → `data/states_coded.csv`, `analysis/states_stats.md`, `analysis/states_numbers.csv` |
 | `12_states_map.py` | Tile-grid map of the states → `figures/map_states_tiles.png` / `.svg` |
 | `13_sharper_queries.py` | Week-long question list and search order → `data/sharper_search_order.csv` |
 | `14_sharper_code.py` | Coding of the week-long question and comparison with the original → `data/sharper_coded.csv`, `analysis/sharper_stats.md`, `analysis/sharper_numbers.csv` |
 | `15_sharper_map.py` | World map for the week-long question → `figures/map_world_week.png` / `.svg` |
-| `16_interactive_map.py` | Interactive map, both questions and every answer → `docs/index.html` |
+| `16_interactive_map.py` | Interactive map with both questions and every answer → `docs/index.html` |
 
 ## Data (`data/`)
 
 | File | What it is |
 |---|---|
 | `raw_results.txt` | The original question's AI Overview captures, one block per search (first ~650 characters, with citation chips stripped) |
-| `countries.csv` | Countries, demonyms, World Bank region, income group, population, GDP per capita and group memberships |
+| `countries.csv` | Countries, demonyms, World Bank region, income group, population, GDP per capita, and group memberships |
 | `search_order.csv` | The seeded random order of the searches |
-| `responses_coded.csv` | One row per search, with category, opening, first two sentences and flags |
+| `responses_coded.csv` | One row per search, with category, opening, first two sentences, and flags |
 | `hospitality_coded.csv` | One row per country (185), the main file for the original question |
 | `retest_results.txt`, `retest_coded.csv` | A second search for 20 countries the same evening |
 | `pilot_results.txt`, `pilot_coded.csv` | Two alternative wordings tried on 12 countries |
 | `sharper_search_order.csv`, `sharper_raw_results.txt`, `sharper_coded.csv` | The week-long question for all 185 countries (captures of about 260 to 350 characters) |
-| `states.csv`, `state_search_order.csv`, `states_context.csv` | The 50 states, their search order, income and population |
+| `states.csv`, `state_search_order.csv`, `states_context.csv` | The 50 states, their search order, income, and population |
 | `states_raw_results.txt`, `states_coded.csv` | The original question for the states |
 | `states_checks_raw.txt`, `states_checks_coded.csv` | State searches repeated with demonyms ("Texan") and with the same wording |
 | `naturalearth_lowres/` | Natural Earth 1:110m country outlines |
@@ -67,7 +67,7 @@ I coded each answer by how it opens.
 - **Yes** opens with the word "Yes."
 - **Yes-ish** affirms a cultural fit without saying yes ("fits right into Chilean hospitality").
 - **No-ish** denies that hosting is distinctive without saying no ("isn't uniquely 'Belgian'", "Not uniquely").
-- **No** opens with "No," "Not really," "Not especially" or "Not automatically."
+- **No** opens with "No," "Not really," "Not especially," or "Not automatically."
 
 Judgment calls are listed in `CODES` and `FLAGS` in `scripts/02_code_responses.py`.
 
@@ -86,8 +86,8 @@ The states use the state's name as the adjective ("Is it very Texas to let someo
 
 ## How I ran the searches
 
-I ran one search per country (and per state), in random order, typing each question into Google in a signed-in Chrome browser in New York on December 11, 2026, and saved the opening of each AI Overview as text. The countries are every UN member except the 11 with fewer than about 100,000 people, plus Taiwan, Palestine and Kosovo.
+I ran one search per country (and per state), in random order, typing each question into Google in a signed-in Chrome browser in New York on December 11, 2026, and saved the opening of each AI Overview as text. The countries are every UN member except the 11 with fewer than about 100,000 people, plus Taiwan, Palestine, and Kosovo.
 
 A few searches needed different wording. In the original question, "Congolese" was searched once and counts for both Congos. Saint Vincent and the Grenadines was searched as "Vincy" because "Vincentian" came back about the St. Vincent de Paul charity, and the Central African Republic was searched by name because "Central African" came back about the whole region. The week-long question uses country names, and because "In Georgia" came back about the U.S. state, I searched "In the country of Georgia" instead (the first capture stays in `data/sharper_raw_results.txt` with status `misread`).
 
-Some answers include advice about hosting in New York, presumably because the searches came from there, and a few include a stray line of Google's own search planning ("Let's do a quick search..."). Those answers are marked in the `capture_note`, `mentions_new_york` and `leaked_planning_text` columns.
+Some answers include advice about hosting in New York, presumably because the searches came from there, and a few include a stray line of Google's own search planning ("Let's do a quick search..."). Those answers are marked in the `capture_note`, `mentions_new_york`, and `leaked_planning_text` columns.
