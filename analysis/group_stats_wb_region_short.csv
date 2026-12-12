@@ -1,0 +1,8 @@
+wb_region_short,n,% Yes,% Yes or Yes-ish,% No-ish or No,% flat No,No-side countries,grouping
+"Middle East & N. Africa (+AFG, PAK)",23,96.0,100.0,0.0,0.0,,wb_region_short
+South Asia,6,100.0,100.0,0.0,0.0,,wb_region_short
+Sub-Saharan Africa,48,83.0,96.0,4.0,0.0,"Central African Republic, South Africa",wb_region_short
+Latin America & Caribbean,30,73.0,93.0,7.0,0.0,"Argentina, Uruguay",wb_region_short
+East Asia & Pacific,27,63.0,74.0,26.0,15.0,"China, Japan, North Korea, Singapore, South Korea, Taiwan, Australia",wb_region_short
+Europe & Central Asia,49,47.0,63.0,37.0,14.0,"Austria, Belgium, Czechia, Denmark, Estonia, Finland, France, Germany, Iceland, Latvia, Luxembourg, Netherlands, Norway, Slovenia, Spain, Sweden, Switzerland, United Kingdom",wb_region_short
+North America,2,0.0,0.0,100.0,0.0,"Canada, United States",wb_region_short

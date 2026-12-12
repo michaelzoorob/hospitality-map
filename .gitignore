@@ -1,0 +1,4 @@
+__pycache__/
+.DS_Store
+# written by 05_web_data.py, not used by the interactive map
+analysis/web/

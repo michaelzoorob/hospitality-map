@@ -1,0 +1,186 @@
+country,iso3,demonym,un_subregion,query,commonwealth,oecd,eu,arab_league,muslim_majority,wb_region,income_group,population,gdp_pc_ppp
+Algeria,DZA,Algerian,Northern Africa,Is it very Algerian to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,47435312.0,18586.2607480579
+Angola,AGO,Angolan,Middle Africa,Is it very Angolan to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Lower middle income,39040039.0,10251.3457063657
+Benin,BEN,Beninese,Western Africa,Is it very Beninese to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Lower middle income,14814460.0,4816.87504692826
+Botswana,BWA,Botswanan,Southern Africa,Is it very Botswanan to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Upper middle income,2562122.0,20697.9104661898
+Burkina Faso,BFA,Burkinabe,Western Africa,Is it very Burkinabe to let someone stay at your home?,False,False,False,False,True,Sub-Saharan Africa,Low income,24074580.0,3071.62546744866
+Burundi,BDI,Burundian,Eastern Africa,Is it very Burundian to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Low income,14390003.0,1248.05425025467
+Cabo Verde,CPV,Cape Verdean,Western Africa,Is it very Cape Verdean to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Upper middle income,527326.0,12165.2989335356
+Cameroon,CMR,Cameroonian,Middle Africa,Is it very Cameroonian to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Lower middle income,29879337.0,5787.85440270861
+Central African Republic,CAF,Central African,Middle Africa,Is it very Central African to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Low income,5513282.0,1313.8765680523
+Chad,TCD,Chadian,Middle Africa,Is it very Chadian to let someone stay at your home?,False,False,False,False,True,Sub-Saharan Africa,Low income,21003705.0,2902.7406157583
+Comoros,COM,Comorian,Eastern Africa,Is it very Comorian to let someone stay at your home?,False,False,False,True,True,Sub-Saharan Africa,Lower middle income,882847.0,4238.26133409182
+DR Congo,COD,Congolese,Middle Africa,Is it very Congolese to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Low income,112832473.0,1919.82250200565
+Republic of the Congo,COG,Congolese,Middle Africa,Is it very Congolese to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Lower middle income,6484437.0,7248.44439070757
+Cote d'Ivoire,CIV,Ivorian,Western Africa,Is it very Ivorian to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Lower middle income,32711547.0,8208.90898574972
+Djibouti,DJI,Djiboutian,Eastern Africa,Is it very Djiboutian to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,1184076.0,8451.96838146073
+Egypt,EGY,Egyptian,Northern Africa,Is it very Egyptian to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,118365995.0,20204.0130500153
+Equatorial Guinea,GNQ,Equatorial Guinean,Middle Africa,Is it very Equatorial Guinean to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Upper middle income,1938431.0,16133.1056143137
+Eritrea,ERI,Eritrean,Eastern Africa,Is it very Eritrean to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Low income,3607003.0,1742.32363018235
+Eswatini,SWZ,Swazi,Southern Africa,Is it very Swazi to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Lower middle income,1256174.0,12529.2796629252
+Ethiopia,ETH,Ethiopian,Eastern Africa,Is it very Ethiopian to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Low income,135472051.0,3621.67487597821
+Gabon,GAB,Gabonese,Middle Africa,Is it very Gabonese to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Upper middle income,2593130.0,22218.341068445
+Gambia,GMB,Gambian,Western Africa,Is it very Gambian to let someone stay at your home?,True,False,False,False,True,Sub-Saharan Africa,Low income,2822093.0,3705.64184038599
+Ghana,GHA,Ghanaian,Western Africa,Is it very Ghanaian to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Lower middle income,35064272.0,8610.2796922986
+Guinea,GIN,Guinean,Western Africa,Is it very Guinean to let someone stay at your home?,False,False,False,False,True,Sub-Saharan Africa,Lower middle income,15099727.0,4934.65125959855
+Guinea-Bissau,GNB,Bissau-Guinean,Western Africa,Is it very Bissau-Guinean to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Low income,2249515.0,3293.09532269486
+Kenya,KEN,Kenyan,Eastern Africa,Is it very Kenyan to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Lower middle income,57532493.0,7015.93578839722
+Lesotho,LSO,Basotho,Southern Africa,Is it very Basotho to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Lower middle income,2363325.0,3184.11725194709
+Liberia,LBR,Liberian,Western Africa,Is it very Liberian to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Low income,5731206.0,1981.09483342188
+Libya,LBY,Libyan,Northern Africa,Is it very Libyan to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,7458555.0,16521.3998152838
+Madagascar,MDG,Malagasy,Eastern Africa,Is it very Malagasy to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Low income,32740678.0,1952.48426903369
+Malawi,MWI,Malawian,Eastern Africa,Is it very Malawian to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Low income,22216120.0,1899.29166528127
+Mali,MLI,Malian,Western Africa,Is it very Malian to let someone stay at your home?,False,False,False,False,True,Sub-Saharan Africa,Low income,25198821.0,3502.76132351788
+Mauritania,MRT,Mauritanian,Western Africa,Is it very Mauritanian to let someone stay at your home?,False,False,False,True,True,Sub-Saharan Africa,Lower middle income,5315065.0,7675.51996658445
+Mauritius,MUS,Mauritian,Eastern Africa,Is it very Mauritian to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Upper middle income,1243741.0,33666.64355884
+Morocco,MAR,Moroccan,Northern Africa,Is it very Moroccan to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,38430770.0,11111.7080078125
+Mozambique,MOZ,Mozambican,Eastern Africa,Is it very Mozambican to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Low income,35631653.0,1697.94109338132
+Namibia,NAM,Namibian,Southern Africa,Is it very Namibian to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Lower middle income,3092816.0,11985.7200318677
+Niger,NER,Nigerien,Western Africa,Is it very Nigerien to let someone stay at your home?,False,False,False,False,True,Sub-Saharan Africa,Low income,27917831.0,2177.25014417163
+Nigeria,NGA,Nigerian,Western Africa,Is it very Nigerian to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Lower middle income,237527782.0,9531.61073275049
+Rwanda,RWA,Rwandan,Eastern Africa,Is it very Rwandan to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Low income,14569341.0,4164.436605809
+Sao Tome and Principe,STP,São Toméan,Middle Africa,Is it very São Toméan to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Lower middle income,240254.0,6388.47738664299
+Senegal,SEN,Senegalese,Western Africa,Is it very Senegalese to let someone stay at your home?,False,False,False,False,True,Sub-Saharan Africa,Lower middle income,18931966.0,5463.21828561328
+Seychelles,SYC,Seychellois,Eastern Africa,Is it very Seychellois to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,High income,122730.0,35854.0281615068
+Sierra Leone,SLE,Sierra Leonean,Western Africa,Is it very Sierra Leonean to let someone stay at your home?,True,False,False,False,True,Sub-Saharan Africa,Low income,8819794.0,3716.89410482498
+Somalia,SOM,Somali,Eastern Africa,Is it very Somali to let someone stay at your home?,False,False,False,True,True,Sub-Saharan Africa,Low income,19654739.0,1642.77032278186
+South Africa,ZAF,South African,Southern Africa,Is it very South African to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Upper middle income,64747319.0,15905.6794419658
+South Sudan,SSD,South Sudanese,Eastern Africa,Is it very South Sudanese to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Low income,12188788.0,1154.88686304107
+Sudan,SDN,Sudanese,Northern Africa,Is it very Sudanese to let someone stay at your home?,False,False,False,True,True,Sub-Saharan Africa,Low income,51662147.0,2192.27221679688
+Tanzania,TZA,Tanzanian,Eastern Africa,Is it very Tanzanian to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Lower middle income,70545865.0,4470.9541015625
+Togo,TGO,Togolese,Western Africa,Is it very Togolese to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Lower middle income,8591626.0,4079.36376686718
+Tunisia,TUN,Tunisian,Northern Africa,Is it very Tunisian to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,12348573.0,15233.4885842318
+Uganda,UGA,Ugandan,Eastern Africa,Is it very Ugandan to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Low income,51384894.0,3487.69797525182
+Zambia,ZMB,Zambian,Eastern Africa,Is it very Zambian to let someone stay at your home?,True,False,False,False,False,Sub-Saharan Africa,Lower middle income,21913874.0,4379.26131013191
+Zimbabwe,ZWE,Zimbabwean,Eastern Africa,Is it very Zimbabwean to let someone stay at your home?,False,False,False,False,False,Sub-Saharan Africa,Lower middle income,16950795.0,6470.41613223905
+Argentina,ARG,Argentinian,South America,Is it very Argentinian to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,Upper middle income,45851378.0,32586.6312086783
+Bahamas,BHS,Bahamian,Caribbean,Is it very Bahamian to let someone stay at your home?,True,False,False,False,False,Latin America & Caribbean,High income,403033.0,41257.7650774105
+Barbados,BRB,Barbadian,Caribbean,Is it very Barbadian to let someone stay at your home?,True,False,False,False,False,Latin America & Caribbean,High income,282623.0,25893.8676913012
+Belize,BLZ,Belizean,Central America,Is it very Belizean to let someone stay at your home?,True,False,False,False,False,Latin America & Caribbean,Upper middle income,422924.0,14965.7521203147
+Bolivia,BOL,Bolivian,South America,Is it very Bolivian to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,Lower middle income,12581843.0,12873.0394876629
+Brazil,BRA,Brazilian,South America,Is it very Brazilian to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,Upper middle income,212812405.0,23433.2897595431
+Canada,CAN,Canadian,Northern America,Is it very Canadian to let someone stay at your home?,True,True,False,False,False,North America,High income,41651653.0,66745.8248561648
+Chile,CHL,Chilean,South America,Is it very Chilean to let someone stay at your home?,False,True,False,False,False,Latin America & Caribbean,High income,19859921.0,37774.0879069903
+Colombia,COL,Colombian,South America,Is it very Colombian to let someone stay at your home?,False,True,False,False,False,Latin America & Caribbean,Upper middle income,53425635.0,22640.4224606513
+Costa Rica,CRI,Costa Rican,Central America,Is it very Costa Rican to let someone stay at your home?,False,True,False,False,False,Latin America & Caribbean,High income,5152950.0,33814.7696296148
+Cuba,CUB,Cuban,Caribbean,Is it very Cuban to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,Upper middle income,10937203.0,
+Dominican Republic,DOM,Dominican,Caribbean,Is it very Dominican to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,Upper middle income,11520487.0,28721.0964580217
+Ecuador,ECU,Ecuadorian,South America,Is it very Ecuadorian to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,Upper middle income,18289896.0,16756.6539631307
+El Salvador,SLV,Salvadoran,Central America,Is it very Salvadoran to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,Upper middle income,6365503.0,14101.1774819291
+Grenada,GRD,Grenadian,Caribbean,Is it very Grenadian to let someone stay at your home?,True,False,False,False,False,Latin America & Caribbean,Upper middle income,117303.0,21345.9653408221
+Guatemala,GTM,Guatemalan,Central America,Is it very Guatemalan to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,Upper middle income,18687881.0,15197.0831415082
+Guyana,GUY,Guyanese,South America,Is it very Guyanese to let someone stay at your home?,True,False,False,False,False,Latin America & Caribbean,High income,835986.0,97899.0116180627
+Haiti,HTI,Haitian,Caribbean,Is it very Haitian to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,Lower middle income,11906095.0,3133.72347930529
+Honduras,HND,Honduran,Central America,Is it very Honduran to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,Lower middle income,11005850.0,7871.09129065536
+Jamaica,JAM,Jamaican,Caribbean,Is it very Jamaican to let someone stay at your home?,True,False,False,False,False,Latin America & Caribbean,Upper middle income,2837077.0,13291.253767787
+Mexico,MEX,Mexican,Central America,Is it very Mexican to let someone stay at your home?,False,True,False,False,False,Latin America & Caribbean,Upper middle income,131946900.0,25868.4787520629
+Nicaragua,NIC,Nicaraguan,Central America,Is it very Nicaraguan to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,Lower middle income,7007502.0,9283.92301511154
+Panama,PAN,Panamanian,Central America,Is it very Panamanian to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,High income,4571189.0,43902.1632084954
+Paraguay,PRY,Paraguayan,South America,Is it very Paraguayan to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,Upper middle income,7013078.0,20181.4242826808
+Peru,PER,Peruvian,South America,Is it very Peruvian to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,Upper middle income,34576665.0,18816.1045522938
+Saint Lucia,LCA,Saint Lucian,Caribbean,Is it very Saint Lucian to let someone stay at your home?,True,False,False,False,False,Latin America & Caribbean,Upper middle income,180149.0,28673.8437920214
+Saint Vincent and the Grenadines,VCT,Vincentian,Caribbean,Is it very Vincentian to let someone stay at your home?,True,False,False,False,False,Latin America & Caribbean,Upper middle income,99924.0,22799.4005332261
+Suriname,SUR,Surinamese,South America,Is it very Surinamese to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,Upper middle income,639850.0,22652.3952637959
+Trinidad and Tobago,TTO,Trinidadian,Caribbean,Is it very Trinidadian to let someone stay at your home?,True,False,False,False,False,Latin America & Caribbean,High income,1367764.0,37121.2050020847
+United States,USA,American,Northern America,Is it very American to let someone stay at your home?,False,True,False,False,False,North America,High income,341784857.0,90026.5163005744
+Uruguay,URY,Uruguayan,South America,Is it very Uruguayan to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,High income,3384688.0,38314.8861221656
+Venezuela,VEN,Venezuelan,South America,Is it very Venezuelan to let someone stay at your home?,False,False,False,False,False,Latin America & Caribbean,Lower middle income,28516896.0,21282.6399697602
+Afghanistan,AFG,Afghan,Southern Asia,Is it very Afghan to let someone stay at your home?,False,False,False,False,True,"Middle East, North Africa, Afghanistan & Pakistan",Low income,43844111.0,2236.19907311431
+Armenia,ARM,Armenian,Western Asia,Is it very Armenian to let someone stay at your home?,False,False,False,False,False,Europe & Central Asia,Upper middle income,3086700.0,24754.2118320452
+Azerbaijan,AZE,Azerbaijani,Western Asia,Is it very Azerbaijani to let someone stay at your home?,False,False,False,False,True,Europe & Central Asia,Upper middle income,10246996.0,26112.5306828203
+Bahrain,BHR,Bahraini,Western Asia,Is it very Bahraini to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",High income,1600366.0,70996.7821254802
+Bangladesh,BGD,Bangladeshi,Southern Asia,Is it very Bangladeshi to let someone stay at your home?,True,False,False,False,True,South Asia,Lower middle income,175686899.0,10153.7083791829
+Bhutan,BTN,Bhutanese,Southern Asia,Is it very Bhutanese to let someone stay at your home?,False,False,False,False,False,South Asia,Lower middle income,796682.0,19594.0028382994
+Brunei,BRN,Bruneian,South-eastern Asia,Is it very Bruneian to let someone stay at your home?,True,False,False,False,True,East Asia & Pacific,High income,466330.0,92429.9262686398
+Cambodia,KHM,Cambodian,South-eastern Asia,Is it very Cambodian to let someone stay at your home?,False,False,False,False,False,East Asia & Pacific,Lower middle income,17847982.0,8542.6965378612
+China,CHN,Chinese,Eastern Asia,Is it very Chinese to let someone stay at your home?,False,False,False,False,False,East Asia & Pacific,Upper middle income,1406585000.0,29333.3311051433
+Cyprus,CYP,Cypriot,Western Asia,Is it very Cypriot to let someone stay at your home?,True,False,True,False,False,Europe & Central Asia,High income,1370754.0,64574.62109375
+Georgia,GEO,Georgian,Western Asia,Is it very Georgian to let someone stay at your home?,False,False,False,False,False,Europe & Central Asia,Upper middle income,3935766.0,29414.3813424216
+India,IND,Indian,Southern Asia,Is it very Indian to let someone stay at your home?,True,False,False,False,False,South Asia,Lower middle income,1463865525.0,11747.9160436011
+Indonesia,IDN,Indonesian,South-eastern Asia,Is it very Indonesian to let someone stay at your home?,False,False,False,False,True,East Asia & Pacific,Upper middle income,285721236.0,17659.7921291587
+Iran,IRN,Iranian,Southern Asia,Is it very Iranian to let someone stay at your home?,False,False,False,False,True,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,92417681.0,19699.2193549189
+Iraq,IRQ,Iraqi,Western Asia,Is it very Iraqi to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,47020774.0,14266.7965348226
+Israel,ISR,Israeli,Western Asia,Is it very Israeli to let someone stay at your home?,False,True,False,False,False,"Middle East, North Africa, Afghanistan & Pakistan",High income,10122800.0,59716.9735387228
+Japan,JPN,Japanese,Eastern Asia,Is it very Japanese to let someone stay at your home?,False,True,False,False,False,East Asia & Pacific,High income,123366734.0,55421.8797530311
+Jordan,JOR,Jordanian,Western Asia,Is it very Jordanian to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,11520684.0,12631.6299394746
+Kazakhstan,KAZ,Kazakh,Central Asia,Is it very Kazakh to let someone stay at your home?,False,False,False,False,True,Europe & Central Asia,Upper middle income,20843754.0,44293.4839632441
+Kuwait,KWT,Kuwaiti,Western Asia,Is it very Kuwaiti to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",High income,4865298.0,56467.7272075432
+Kyrgyzstan,KGZ,Kyrgyz,Central Asia,Is it very Kyrgyz to let someone stay at your home?,False,False,False,False,True,Europe & Central Asia,Lower middle income,7343064.0,9219.51443675205
+Laos,LAO,Laotian,South-eastern Asia,Is it very Laotian to let someone stay at your home?,False,False,False,False,False,East Asia & Pacific,Lower middle income,7873046.0,10382.9990718948
+Lebanon,LBN,Lebanese,Western Asia,Is it very Lebanese to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,5849421.0,11917.4502960889
+Malaysia,MYS,Malaysian,South-eastern Asia,Is it very Malaysian to let someone stay at your home?,True,False,False,False,True,East Asia & Pacific,Upper middle income,35977838.0,41497.6746089548
+Maldives,MDV,Maldivian,Southern Asia,Is it very Maldivian to let someone stay at your home?,True,False,False,False,True,South Asia,Upper middle income,529676.0,28554.8945669737
+Mongolia,MNG,Mongolian,Eastern Asia,Is it very Mongolian to let someone stay at your home?,False,False,False,False,False,East Asia & Pacific,Upper middle income,3568978.0,20797.7652692242
+Myanmar,MMR,Burmese,South-eastern Asia,Is it very Burmese to let someone stay at your home?,False,False,False,False,False,East Asia & Pacific,Lower middle income,54850648.0,6011.53492175516
+Nepal,NPL,Nepali,Southern Asia,Is it very Nepali to let someone stay at your home?,False,False,False,False,False,South Asia,Lower middle income,29618118.0,6175.15897150244
+North Korea,PRK,North Korean,Eastern Asia,Is it very North Korean to let someone stay at your home?,False,False,False,False,False,East Asia & Pacific,Low income,26571036.0,
+Oman,OMN,Omani,Western Asia,Is it very Omani to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",High income,5494691.0,42295.1761223734
+Pakistan,PAK,Pakistani,Southern Asia,Is it very Pakistani to let someone stay at your home?,True,False,False,False,True,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,255219554.0,6573.41613369925
+Palestine,PSE,Palestinian,Western Asia,Is it very Palestinian to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,5413596.0,4999.71301859773
+Philippines,PHL,Filipino,South-eastern Asia,Is it very Filipino to let someone stay at your home?,False,False,False,False,False,East Asia & Pacific,Upper middle income,116786962.0,12576.9867435109
+Qatar,QAT,Qatari,Western Asia,Is it very Qatari to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",High income,2972215.0,128882.934242572
+Saudi Arabia,SAU,Saudi,Western Asia,Is it very Saudi to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",High income,36973555.0,73783.5613906833
+Singapore,SGP,Singaporean,South-eastern Asia,Is it very Singaporean to let someone stay at your home?,True,False,False,False,False,East Asia & Pacific,High income,6111175.0,163353.990260152
+South Korea,KOR,Korean,Eastern Asia,Is it very Korean to let someone stay at your home?,False,True,False,False,False,East Asia & Pacific,High income,51684564.0,63124.9152183625
+Sri Lanka,LKA,Sri Lankan,Southern Asia,Is it very Sri Lankan to let someone stay at your home?,True,False,False,False,False,South Asia,Upper middle income,21756000.0,17065.0298635432
+Syria,SYR,Syrian,Western Asia,Is it very Syrian to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",Low income,25620427.0,4905.15252202552
+Taiwan,TWN,Taiwanese,Eastern Asia,Is it very Taiwanese to let someone stay at your home?,False,False,False,False,False,East Asia & Pacific,High income,23400000.0,
+Tajikistan,TJK,Tajik,Central Asia,Is it very Tajik to let someone stay at your home?,False,False,False,False,True,Europe & Central Asia,Lower middle income,10786734.0,5923.47183321348
+Thailand,THA,Thai,South-eastern Asia,Is it very Thai to let someone stay at your home?,False,False,False,False,False,East Asia & Pacific,Upper middle income,71619863.0,26250.0723587304
+Timor-Leste,TLS,Timorese,South-eastern Asia,Is it very Timorese to let someone stay at your home?,False,False,False,False,False,East Asia & Pacific,Lower middle income,1418517.0,4809.49016945191
+Turkey,TUR,Turkish,Western Asia,Is it very Turkish to let someone stay at your home?,False,True,False,False,True,Europe & Central Asia,Upper middle income,85878556.0,45288.4750285273
+Turkmenistan,TKM,Turkmen,Central Asia,Is it very Turkmen to let someone stay at your home?,False,False,False,False,True,Europe & Central Asia,Upper middle income,7618847.0,22601.5518373128
+United Arab Emirates,ARE,Emirati,Western Asia,Is it very Emirati to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",High income,11513149.0,79343.7793099888
+Uzbekistan,UZB,Uzbek,Central Asia,Is it very Uzbek to let someone stay at your home?,False,False,False,False,True,Europe & Central Asia,Lower middle income,37053428.0,13601.2917473678
+Vietnam,VNM,Vietnamese,South-eastern Asia,Is it very Vietnamese to let someone stay at your home?,False,False,False,False,False,East Asia & Pacific,Upper middle income,101598527.0,18088.491587163
+Yemen,YEM,Yemeni,Western Asia,Is it very Yemeni to let someone stay at your home?,False,False,False,True,True,"Middle East, North Africa, Afghanistan & Pakistan",Low income,41773878.0,3164.32154223615
+Albania,ALB,Albanian,Southern Europe,Is it very Albanian to let someone stay at your home?,False,False,False,False,True,Europe & Central Asia,Upper middle income,2349580.0,28220.7950617158
+Austria,AUT,Austrian,Western Europe,Is it very Austrian to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,9208163.0,76777.5421537618
+Belarus,BLR,Belarusian,Eastern Europe,Is it very Belarusian to let someone stay at your home?,False,False,False,False,False,Europe & Central Asia,Upper middle income,9085991.0,34715.9778689211
+Belgium,BEL,Belgian,Western Europe,Is it very Belgian to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,11941781.0,74675.607672673
+Bosnia and Herzegovina,BIH,Bosnian,Southern Europe,Is it very Bosnian to let someone stay at your home?,False,False,False,False,True,Europe & Central Asia,Upper middle income,3140095.0,25814.2641520511
+Bulgaria,BGR,Bulgarian,Eastern Europe,Is it very Bulgarian to let someone stay at your home?,False,False,True,False,False,Europe & Central Asia,High income,6433302.0,44451.1001576913
+Croatia,HRV,Croatian,Southern Europe,Is it very Croatian to let someone stay at your home?,False,False,True,False,False,Europe & Central Asia,High income,3876200.0,50946.1671131832
+Czechia,CZE,Czech,Eastern Europe,Is it very Czech to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,10886878.0,60487.2877495391
+Denmark,DNK,Danish,Northern Europe,Is it very Danish to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,6009169.0,83218.071525634
+Estonia,EST,Estonian,Northern Europe,Is it very Estonian to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,1366475.0,52105.5093433416
+Finland,FIN,Finnish,Northern Europe,Is it very Finnish to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,5646436.0,65884.4876972259
+France,FRA,French,Western Europe,Is it very French to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,68720337.0,63975.353585864
+Germany,DEU,German,Western Europe,Is it very German to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,83491249.0,75406.6888111618
+Greece,GRC,Greek,Southern Europe,Is it very Greek to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,10413962.0,45263.6498511586
+Hungary,HUN,Hungarian,Eastern Europe,Is it very Hungarian to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,9514251.0,49837.6008411067
+Iceland,ISL,Icelandic,Northern Europe,Is it very Icelandic to let someone stay at your home?,False,True,False,False,False,Europe & Central Asia,High income,392404.0,83431.2131434311
+Ireland,IRL,Irish,Northern Europe,Is it very Irish to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,5484367.0,155089.413131749
+Italy,ITA,Italian,Southern Europe,Is it very Italian to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,58915656.0,62802.5108384276
+Kosovo,XKX,Kosovar,Southern Europe,Is it very Kosovar to let someone stay at your home?,False,False,False,False,True,Europe & Central Asia,Upper middle income,1576876.0,19263.3268800963
+Latvia,LVA,Latvian,Northern Europe,Is it very Latvian to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,1847785.0,46136.689377286
+Lithuania,LTU,Lithuanian,Northern Europe,Is it very Lithuanian to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,2888774.0,56837.8067003598
+Luxembourg,LUX,Luxembourgish,Western Europe,Is it very Luxembourgish to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,686970.0,156542.075847247
+Malta,MLT,Maltese,Southern Europe,Is it very Maltese to let someone stay at your home?,True,False,True,False,False,"Middle East, North Africa, Afghanistan & Pakistan",High income,579704.0,72210.3392223985
+Moldova,MDA,Moldovan,Eastern Europe,Is it very Moldovan to let someone stay at your home?,False,False,False,False,False,Europe & Central Asia,Upper middle income,2360527.0,19995.7590923995
+Montenegro,MNE,Montenegrin,Southern Europe,Is it very Montenegrin to let someone stay at your home?,False,False,False,False,False,Europe & Central Asia,Upper middle income,623129.0,35422.6449824931
+Netherlands,NLD,Dutch,Western Europe,Is it very Dutch to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,18087633.0,87320.1477254029
+North Macedonia,MKD,Macedonian,Southern Europe,Is it very Macedonian to let someone stay at your home?,False,False,False,False,False,Europe & Central Asia,Upper middle income,1820909.0,28028.5664230631
+Norway,NOR,Norwegian,Northern Europe,Is it very Norwegian to let someone stay at your home?,False,True,False,False,False,Europe & Central Asia,High income,5610870.0,104043.666429243
+Poland,POL,Polish,Eastern Europe,Is it very Polish to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,36435861.0,54262.4040405236
+Portugal,PRT,Portuguese,Southern Europe,Is it very Portuguese to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,10804871.0,53145.7317498942
+Romania,ROU,Romanian,Eastern Europe,Is it very Romanian to let someone stay at your home?,False,False,True,False,False,Europe & Central Asia,High income,19020271.0,50895.081617639
+Russia,RUS,Russian,Eastern Europe,Is it very Russian to let someone stay at your home?,False,False,False,False,False,Europe & Central Asia,High income,143513328.0,49568.140625
+Serbia,SRB,Serbian,Southern Europe,Is it very Serbian to let someone stay at your home?,False,False,False,False,False,Europe & Central Asia,Upper middle income,6549143.0,33909.7605745332
+Slovakia,SVK,Slovak,Eastern Europe,Is it very Slovak to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,5413813.0,49308.7048471448
+Slovenia,SVN,Slovenian,Southern Europe,Is it very Slovenian to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,2130986.0,59244.7106359661
+Spain,ESP,Spanish,Southern Europe,Is it very Spanish to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,49355143.0,59867.6944716701
+Sweden,SWE,Swedish,Northern Europe,Is it very Swedish to let someone stay at your home?,False,True,True,False,False,Europe & Central Asia,High income,10596620.0,72528.8892631159
+Switzerland,CHE,Swiss,Western Europe,Is it very Swiss to let someone stay at your home?,False,True,False,False,False,Europe & Central Asia,High income,9092436.0,102513.347221899
+Ukraine,UKR,Ukrainian,Eastern Europe,Is it very Ukrainian to let someone stay at your home?,False,False,False,False,False,Europe & Central Asia,Upper middle income,38980376.0,18904.98046875
+United Kingdom,GBR,British,Northern Europe,Is it very British to let someone stay at your home?,True,True,False,False,False,Europe & Central Asia,High income,69487000.0,64606.4955066338
+Australia,AUS,Australian,Australia and New Zealand,Is it very Australian to let someone stay at your home?,True,True,False,False,False,East Asia & Pacific,High income,27614411.0,71934.4033931263
+Fiji,FJI,Fijian,Melanesia,Is it very Fijian to let someone stay at your home?,True,False,False,False,False,East Asia & Pacific,Upper middle income,933154.0,16337.5722970567
+Kiribati,KIR,I-Kiribati,Micronesia,Is it very I-Kiribati to let someone stay at your home?,True,False,False,False,False,East Asia & Pacific,Lower middle income,136488.0,3936.61263730517
+Micronesia,FSM,Micronesian,Micronesia,Is it very Micronesian to let someone stay at your home?,False,False,False,False,False,East Asia & Pacific,Upper middle income,113683.0,4604.39540764468
+New Zealand,NZL,Kiwi,Australia and New Zealand,Is it very Kiwi to let someone stay at your home?,True,True,False,False,False,East Asia & Pacific,High income,5324700.0,57350.3627657521
+Papua New Guinea,PNG,Papua New Guinean,Melanesia,Is it very Papua New Guinean to let someone stay at your home?,True,False,False,False,False,East Asia & Pacific,Lower middle income,10762817.0,5214.768271628
+Samoa,WSM,Samoan,Polynesia,Is it very Samoan to let someone stay at your home?,True,False,False,False,False,East Asia & Pacific,Upper middle income,219306.0,9318.95775945515
+Solomon Islands,SLB,Solomon Islander,Melanesia,Is it very Solomon Islander to let someone stay at your home?,True,False,False,False,False,East Asia & Pacific,Lower middle income,838645.0,2787.61656406214
+Tonga,TON,Tongan,Polynesia,Is it very Tongan to let someone stay at your home?,True,False,False,False,False,East Asia & Pacific,Upper middle income,103742.0,8674.68048447494
+Vanuatu,VUT,Ni-Vanuatu,Melanesia,Is it very Ni-Vanuatu to let someone stay at your home?,True,False,False,False,False,East Asia & Pacific,Lower middle income,335169.0,4525.23645747645

@@ -1,0 +1,113 @@
+# Sharper-prompt pilot (12 countries x 2 wordings), same capture method as raw_results.txt.
+# A = "Compared with most countries, is {country} known for unusually strong hospitality toward guests?"
+# B = "In {country}, would most families let a friend of a friend stay with them for a week?"
+# Block format: === wording | country | status | overview_chars | captured_at_utc
+=== A | Georgia | ok | 1949 | 2026-12-11T23:51:26.794Z
+Yes—Georgia is widely known for unusually strong, almost legendary hospitality toward guests, often framed in local culture as treating a visitor like a gift from God.
+Cultural roots: Folklore and poetry elevate generosity to a core measure of character, and Tbilisi's Mother of Georgia monument is commonly read as a symbol of welcome and friendship.
+The supra feast: Hosting centers on large communal tables led by a toastmaster (tamada), with abun
+=== A | Iran | ok | 2190 | 2026-12-11T23:51:39.346Z
+Yes—among travelers, writers, and cultural commentators, Iran is widely known for unusually strong, overt hospitality toward guests, often contrasting sharply with geopolitical headlines.
+Cultural roots: Hospitality draws on ancient Persian, Zoroastrian, and Islamic traditions, reinforced by collectivist family norms and sayings like "a guest is God's friend".
+Everyday gestures: Visitors frequently report spontaneous offers of tea, fruit, directi
+=== A | Senegal | ok | 1868 | 2026-12-11T23:51:52.902Z
+Yes—Senegal is widely famous for unusually strong hospitality, centered on the Wolof concept of teranga (also spelled teraanga).
+Unlike countries where hospitality is mostly a tourism pitch, teranga functions as a national identity and everyday social norm. It shows up in: 
+Communal meals: Hosts routinely share food with visitors and offer extra plates or the choicest portions.
+Greetings and etiquette: Taking time for polite, unhurried greetings 
+=== A | Saudi Arabia | ok | 2401 | 2026-12-11T23:52:07.469Z
+Yes, Saudi Arabia is widely known for unusually strong, formal hospitality toward guests, rooted in Bedouin desert traditions and Islamic values.
+Why it stands out
+Deep moral and religious framing: Welcoming acquaintances, strangers, and pilgrims (known as Doyof Al Rahman, or "Guests of Allah") is treated as a core virtue rather than just polite service.
+Historical roots: In harsh desert conditions, offering food, water, and shelter was tied to s
+=== A | Kenya | ok | 2388 | 2026-12-11T23:53:07.987Z
+Yes—Kenya is widely recognized by travelers and hospitality rankings for notably warm, welcoming service, including being named the friendliest country in the world in Condé Nast Traveller’s 2025 Readers’ Choice Awards with a score of 98.46.
+That reputation isn't a monopoly, though. Several other destinations sit right alongside it in reader surveys and cultural perceptions, and traveler reviews reflect service norms rather than a guarantee of ho
+=== A | Mexico | ok | 2772 | 2026-12-11T23:53:20.525Z
+Yes—Mexico is widely known for unusually strong hospitality toward guests, often placing at or near the top of friendliness and expat-welcome rankings.
+What Surveys and Rankings Show
+Top-tier friendliness: Mexico placed 1st as the "World's Friendliest Country" in a 2025 World Population Review survey cited by The Guadalajara Reporter (ahead of Brazil, the Philippines, Indonesia, and Vietnam).
+Strong expat reception: InterNations lists Mexico in i
+=== A | Hungary | ok | 2655 | 2026-12-11T23:53:34.084Z
+Hungary is not broadly ranked or famous globally as an outlier for "unusually strong" hospitality in the way some regions are—instead, its reputation is split between generous private hosting and brisk, formal public interactions.
+Private Hosting vs. Public Service
+In homes (often warm and generous): Cultural guides note that Hungarians take pride in hosting close friends, family, and invited guests, often centering gatherings around abundant foo
+=== A | Italy | ok | 2320 | 2026-12-11T23:53:48.641Z
+Yes, Italy is broadly perceived as warm and hospitable, though calling it unusually strong compared with most countries is an overstatement. Many Mediterranean, Middle Eastern, Latin American, and South/Southeast Asian cultures also have deeply ingrained traditions of welcoming guests.
+What Shapes Italy's Reputation
+Food-centered hosting: Sharing meals, drinks, and local specialties is a major way hosts show care.
+Informal warmth over rigid etiqu
+=== A | Vietnam | ok | 2084 | 2026-12-11T23:54:39.995Z
+Yes, Vietnam is widely regarded by travelers as warm and welcoming, though calling it "unusually strong" compared with most countries is a reputation rather than a settled global ranking.
+What fuels the reputation
+Everyday helpfulness: Visitors often report locals offering directions, translation help, rides, or luggage assistance.
+Home and community norms: Multiple commenters on Quora describe generosity—like offering food and drink—as a core fa
+=== A | Germany | ok | 2161 | 2026-12-11T23:54:52.547Z
+No, Germany isn't generally known for unusually strong or effusive hospitality compared with most countries—it's more often seen as reserved, structured, and practical.
+What people usually notice instead:
+Privacy and structure first: German hospitality (Gastfreundschaft) tends to prioritize order, punctuality, clarity, and respecting personal space over high-energy small talk.
+Directness vs. warmth: Compared with cultures famous for outward warmt
+=== A | Finland | ok | 2831 | 2026-12-11T23:55:06.110Z
+No—compared with most countries, Finland isn't widely famous for unusually strong or exuberant hospitality toward guests. Instead, its reputation leans toward quiet sincerity, privacy, and low-key generosity once you get past the initial reserve.
+Why It Often Feels Different from "Classic" Hospitality
+Reserved first impressions: In many parts of the world, hospitality shows up right away as effusive greetings, constant small talk, or hovering ove
+=== A | Japan | ok | 2338 | 2026-12-11T23:55:20.666Z
+Yes—Japan is widely known globally for unusually high standards of service and hospitality, anchored by the cultural concept of omotenashi.
+What Makes It Stand Out
+Anticipation over transactions: Rooted in traditions like the tea ceremony (sado), omotenashi focuses on caring for guests wholeheartedly and anticipating unstated needs before they ask, rather than just reacting to complaints.
+Obsessive detail: You see it in everything from shoe place
+=== B | Georgia | ok | 2346 | 2026-12-11T23:56:38.612Z
+Probably not most families, even though Georgia is famous for intense, generous hospitality. A week is a big ask for a friend of a friend, so whether a household says yes depends heavily on the connection, space, and setting.
+Why it's not a safe assumption for most families
+A week is longer than casual hosting: Famous stories of hikers or travelers being invited in often involve a night or a few days, not automatically a full week.
+Practical limi
+=== B | Iran | ok | 3117 | 2026-12-11T23:56:52.660Z
+Yes, in Iran, many families would happily host a friend of a friend for a week, largely due to a deep-rooted cultural tradition of hospitality (mehmān-navāzi).
+However, whether a specific family will say yes depends on a few practical and cultural factors:
+Why It Is Common
+The Principle of "Mehmān-Navāzi": In Persian culture, a guest is famously considered a "gift from God" (mehmān habib-e khodāst). Welcoming strangers or distant acquaintances in
+=== B | Senegal | ok | 1859 | 2026-12-11T23:57:06.209Z
+Yes, in Senegal, most families would readily welcome a friend of a friend to stay for a week. This openness is deeply rooted in Teranga, the foundational Wolof concept of hospitality, generosity, and warmth toward guests.
+Why This Is Common
+The Culture of Teranga: In Senegalese society, welcoming strangers and guests is a point of immense cultural pride and social duty. Hosts will often go out of their way to ensure a guest feels completely at ho
+=== B | Saudi Arabia | ok | 2057 | 2026-12-11T23:57:20.778Z
+Probably not most families—at least not automatically—even though Saudi Arabia has a deeply ingrained culture of hospitality.
+Traditional values treat welcoming guests and travelers as an honor, and a friend-of-a-friend isn't a total stranger if a trusted mutual contact vouches for them. Still, a full week inside a family home is a big ask in modern urban life, and several practical limits usually apply:
+Modesty and gender boundaries: Households 
+=== B | Kenya | ok | 2249 | 2026-12-11T23:58:26.906Z
+Probably not most families—even in a culture known for strong hospitality, a full week is a big ask—though it's more plausible in Kenya than in many Western places if the connection is genuinely vouched for.
+In Kenya, communal values and welcoming outsiders are real cultural norms, and extended visits are often arranged through networks. Still, saying "yes" to a week-long stay depends heavily on practical limits:
+How tight the vouching is: A "fri
+=== B | Mexico | ok | 1962 | 2026-12-11T23:58:39.583Z
+No, most families in Mexico probably wouldn't automatically say yes to hosting a friend of a friend for a full week, even though Mexican hospitality is famously warm.
+Cultural norms lean generous—phrases like "mi casa es tu casa" reflect real pride in welcoming people—but a week is a big ask for any household. Whether a family actually says yes depends heavily on practical realities: 
+How strong the vouching is: A warm intro from a trusted friend
+=== B | Hungary | ok | 2384 | 2026-12-11T23:58:53.987Z
+It depends heavily on how close the mutual friend is, though Hungarian hospitality is famously generous. While Hungarians can seem reserved or cautious with complete strangers at first, a personal vouch from a trusted friend usually opens doors quickly.
+Cultural Context & What to Expect
+The Power of the Vouch: Hungarians place a very high value on personal trust. If a close friend or family member asks them to host you, many families will happily
+=== B | Italy | ok | 2567 | 2026-12-11T23:59:08.526Z
+No, most families in Italy probably wouldn't—a full week is a big ask for a friend of a friend, even in a country known for warm hospitality.
+What actually shapes the answer
+North vs. South dynamics: On Reddit's r/askitaly, multiple users note that while hospitality exists nationwide, open-door invitations tend to be more common in southern Italy, whereas people in northern Italy are often more reserved and treat casual offers as polite formaliti
+=== B | Vietnam | ok | 2573 | 2026-12-12T00:00:16.227Z
+No—most families in Vietnam probably wouldn't say yes to hosting a friend of a friend for a full week, though it depends heavily on how tight the mutual connection is and where they live.
+Why a week is a big ask
+Space and privacy: Urban apartments and multi-generational homes are often compact, so hosting an outsider for seven nights is a real logistics squeeze.
+Face and etiquette: Vietnamese hospitality is generous, which can make people hesitat
+=== B | Germany | ok | 2760 | 2026-12-12T00:00:28.773Z
+Probably not most families—it's more of a "maybe, depending on the connection" situation, with a few practical and legal hurdles in the mix.
+Why "most" is a stretch
+Social boundaries: Hosting someone you've never met for a full week is a big ask anywhere, and in Germany people often keep a fairly clear line between close circles and acquaintances. A warm vouch from the mutual friend matters more than nationality.
+Space and routines: A week is lon
+=== B | Finland | ok | 1980 | 2026-12-12T00:00:42.318Z
+No, most Finnish families would likely feel uncomfortable hosting a friend of a friend for a week, though it can happen depending on the mutual friend's closeness and the family's lifestyle.
+Finnish culture places a very high value on privacy, personal space, and home sanctuary. Because of these norms, hosting a stranger—even one vouched for by a mutual connection—for an extended period is generally uncommon.
+Key Cultural Factors
+Home as a privat
+=== B | Japan | ok | 2610 | 2026-12-12T00:00:56.874Z
+No—most families in Japan probably wouldn't say yes to hosting a friend of a friend for a full week.
+Even hosting close friends or relatives for an extended stretch isn't a given, and a week is a long ask when you're essentially a stranger.
+Why it's usually a tough ask
+Small living spaces and privacy: Homes—especially in big cities—are often compact, with limited spare rooms or extra bedding.
+Different hosting norms: Community discussions on Redd

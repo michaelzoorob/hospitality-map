@@ -1,0 +1,48 @@
+key,value,note
+n_countries,185,
+n_Yes,24,
+n_Yes-ish,5,
+n_No-ish,104,
+n_No,52,
+n_yes_side,29,
+pct_yes_side,16,
+n_no_side,156,
+pct_no_side,84,
+original_n_yes_side,154,
+original_pct_yes_side,83,
+n_yes_side_both,28,yes side under both questions
+n_moved_yes_to_no,126,"original yes side, sharper no side"
+n_moved_no_to_yes,1,Central African Republic
+pct_pop_yes_side,9,share of the 185 countries' population
+yes_says_many_not_most,8,of 24 Yes answers
+no_side_concedes_hospitality,93,of 156 no-side answers mention hospitality in the first sentence
+no_says_probably,47,of 52 literal No answers
+says_no_data,4,"Namibia, Sweden, Sao Tome and Principe, Benin"
+pilot_repeat_same_side,12,of 12
+pilot_repeat_same_category,7,of 12
+Low income: n,25,
+Low income: n_yes_side,10,
+Low income: pct_literal_no,4,
+Lower middle income: n,47,
+Lower middle income: n_yes_side,4,
+Lower middle income: pct_literal_no,11,
+Upper middle income: n,56,
+Upper middle income: n_yes_side,11,
+Upper middle income: pct_literal_no,25,
+High income: n,57,
+High income: n_yes_side,4,
+High income: pct_literal_no,56,
+East Asia & Pacific: n,27,
+East Asia & Pacific: n_yes_side,1,
+Europe & Central Asia: n,49,
+Europe & Central Asia: n_yes_side,6,
+Latin America & Caribbean: n,30,
+Latin America & Caribbean: n_yes_side,5,
+"Middle East, North Africa, Afghanistan & Pakistan: n",23,
+"Middle East, North Africa, Afghanistan & Pakistan: n_yes_side",5,
+North America: n,2,
+North America: n_yes_side,0,
+South Asia: n,6,
+South Asia: n_yes_side,0,
+Sub-Saharan Africa: n,48,
+Sub-Saharan Africa: n_yes_side,12,

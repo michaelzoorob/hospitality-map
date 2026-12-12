@@ -1,0 +1,3 @@
+muslim_majority,n,% Yes,% Yes or Yes-ish,% No-ish or No,% flat No,No-side countries,grouping
+True,48,98.0,100.0,0.0,0.0,,muslim_majority
+False,137,61.0,77.0,23.0,8.0,"Central African Republic, South Africa, Argentina, Canada, United States, Uruguay, China, Japan, North Korea, Singapore, South Korea, Taiwan, Austria, Belgium, Czechia, Denmark, Estonia, Finland, France, Germany, Iceland, Latvia, Luxembourg, Netherlands, Norway, Slovenia, Spain, Sweden, Switzerland, United Kingdom, Australia",muslim_majority

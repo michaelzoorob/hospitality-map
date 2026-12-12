@@ -1,0 +1,22 @@
+,value
+states,50.0
+n_Yes,8.0
+n_Yes-ish,6.0
+n_Law only,9.0
+n_No-ish,24.0
+n_No,3.0
+yes_side,14.0
+no_side,27.0
+south_yes_side,6.0
+south_states,16.0
+west_no_side,10.0
+west_states,13.0
+northeast_no_side,6.0
+northeast_states,9.0
+southern_hospitality_mentions,6.0
+talks_law,50.0
+demonym_same_side,7.0
+retest_same_side,6.0
+retest_same_category,3.0
+pop_share_yes_side,20.0
+pop_share_no_side,67.0

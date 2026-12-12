@@ -1,0 +1,128 @@
+# Robustness checks for the U.S. state run, same browser session and extractor, captured right after the main run.
+# D = demonym wording ("Is it very Texan to let someone stay at your home?") for 12 states.
+# R = retest: the main-run state-name query searched a second time, for 8 states.
+# Block format: === check_id | state | term | status | overview_chars | captured_at_utc
+=== D1 | Texas | Texan | ok | 1639 | 2026-12-12T01:49:47.634Z
+Culturally, opening your doors fits right into the reputation for Southern and Texan hospitality, though legally in Texas a long-term houseguest can cross into tenant territory faster than people expect.
+What Texas Law Actually Watches
+No magic day count: State law does not set a single number of days that automatically turns a visitor into a tenant.
+Pattern of living matters: Courts and disputes look at facts like paying rent or bills, keeping belongings there, having no other home, holding a key, and oral or implied agreements.
+Removal rules: Short-term guests generally stay around a week or less, whereas someone who establishes residency o
+=== D2 | California | Californian | ok | 2034 | 2026-12-12T01:49:54.151Z
+Not really as a cultural stereotype—letting a friend crash or stay over is pretty normal everywhere—though in California it comes with some famously strict legal quirks once a visit drags on.The Vibe vs. The Reality
+Social norms: Casual hosting and helping friends out aren't unique to California; they're common across the U.S. (including around New York).
+Tenant guest rights: California renters generally have an implied right to "quiet enjoyment" that covers having visitors, though landlords can enforce reasonable lease limits on duration, noise, or overcrowding.
+The 30-day gray area: Stays of 30 days or fewer are typically treated as short-t
+=== D3 | Florida | Floridian | ok | 2057 | 2026-12-12T01:50:03.317Z
+Letting someone stay at your home is pretty common in Florida—especially given its big tourism and home-sharing culture—though it's not uniquely Floridian.
+Culture & Hospitality
+Tourism and home-sharing: Because Florida is a major travel hub, hosting visitors and sharing space is widely familiar.
+Everyday reality: A lot of hosting still comes down to personal ties, family visits, and practical rules rather than state identity.
+Practical Catch if It's a Long Stay
+Rentals and leases: If you rent, your lease usually controls guest limits, and unauthorized occupants can trigger a 7-day notice to cure under Florida Statute 83.56(2)(b).
+Guest vs.
+=== D4 | Kentucky | Kentuckian | ok | 1695 | 2026-12-12T01:50:09.845Z
+Yes—opening your doors to friends, family, or travelers fits right in with the reputation for Southern hospitality in Kentucky, though even the warmest hosts have limits.
+The Cultural Side
+Open-door warmth: Having people over—or letting someone crash for a bit—is widely associated with classic Kentuckian hospitality.
+Boundaries still matter: Folks there are just as likely as anyone else to draw the line if a short visit turns into a permanent arrangement.
+Practical Realities to Watch For
+Lease rules: If you rent, your lease usually sets guest limits or occupancy rules (and can restrict subletting or extra roommates).
+Residency creep: A short
+=== D5 | Hawaii | Hawaiian | ok | 2042 | 2026-12-12T01:50:18.020Z
+Yes—in a cultural sense, opening your home to family or trusted friends fits right in with Hawaiian values around ʻohana (extended family) and multi-generational living, though everyday locals still draw boundaries and have to navigate strict housing rules.
+Cultural side vs. everyday reality
+Extended family & care: Multi-generational households are a normal part of life in Hawaiʻi, whether it's helping an older relative or giving family a place to land during a rough patch.
+Limits with acquaintances: Hosting isn't an automatic free-for-all for strangers or casual friends. In a Reddit r/Hawaii discussion, multiple users noted that free stays a
+=== D6 | Minnesota | Minnesotan | ok | 2012 | 2026-12-12T01:51:21.324Z
+Hosting someone at your home is a common part of everyday hospitality anywhere, though in Minnesota the bigger catch is legal: a long-term houseguest can sometimes be treated like a tenant even without rent or a lease.
+What to know about long-term guests in Minnesota
+No automatic calendar cutoff: Minnesota law doesn't set a single fixed number of days when a guest becomes a tenant.
+How residency can form: Courts and legal guides look at factors like whether the person has another permanent home, how long they've stayed, whether they get mail or move belongings in, and whether they contribute money or household services.
+Removing someone get
+=== D7 | Tennessee | Tennessean | ok | 2287 | 2026-12-12T01:51:29.508Z
+Culturally, yes—welcoming friends, family, or travelers into your home fits right in with classic Southern hospitality, though the legal side gets trickier the longer they stay.
+The Cultural Vibe
+Neighborly norms: Opening a spare room or couch for a few nights is a very familiar gesture across Tennessee and the broader South.
+No special state "guest" pass: Culture doesn't override local rules, so how long someone stays matters more than intent.
+Practical & Legal Catchpoints in Tennessee
+Leases come first: If you rent, your lease usually sets the real limit on overnight guests or extra occupants.
+Local rules vary: Tennessee doesn't have a sing
+=== D8 | Virginia | Virginian | ok | 1989 | 2026-12-12T01:51:36.688Z
+Culturally, opening your doors fits right in with Southern hospitality, though legally in Virginia how long someone stays can quickly turn a favor into a landlord-tenant situation.
+A few practical lines Virginia draws if you're hosting beyond a quick visit:
+Guest vs. tenant: Short visits without rent or residency intent usually stay guests, whereas longer stays, mail, or living arrangements can look like tenancy.
+Home sharing & zoning: State law doesn't block cities or counties from capping unrelated adults in a home, so local zoning matters.
+Lease limits: If you rent, your lease's guest policy usually sets overnight limits before someone cou
+=== D9 | Missouri | Missourian | ok | 2367 | 2026-12-12T01:51:45.219Z
+Hosting a guest isn't uniquely Missourian—it's normal hospitality anywhere—but in Missouri, how long they stay and whether you rent quickly turn a casual favor into a legal issue.
+What to know about Missouri stays
+No special "owner-occupied" pass on landlord-tenant rules: Missouri's landlord-tenant framework doesn't leave out home sharing when you share a room in your own home, so rules around notice, deposits, and formal removal can apply.
+Zoning depends on the city or county: No statewide law stops local governments from limiting who lives together, and local codes set rules on unrelated roommates, occupancy, and short-term rentals. In Kans
+=== D10 | Ohio | Ohioan | ok | 2405 | 2026-12-12T01:51:52.504Z
+Not uniquely Ohioan—hosting friends or family fits broad Midwestern hospitality, though it comes with very real practical and legal caveats in Ohio.
+Culture vs. Reality
+Neighborly vibe: Having people over for a weekend or letting a familiar face crash is common across the Midwest, and Ohio tourism efforts have even played up hosting visiting family and friends.
+Not a state trademark: Plenty of people outside Ohio are just as generous with a spare room, and plenty of Ohioans set firm boundaries—especially if they rent.
+Things to Watch in Ohio
+Leases and HOAs: Even casual overnight stays can run into guest-length limits in a rental agreement.
+L
+=== D11 | Alabama | Alabamian | ok | 1363 | 2026-12-12T01:52:53.652Z
+Hosting someone at your house isn't uniquely Alabamian, though Southern hospitality gives it a familiar reputation. Plenty of people everywhere open a spare room to friends, family, or travelers.
+If you're actually thinking about hosting someone in Alabama for more than a quick visit, a few practical rules come up:
+Lease limits: If you rent, your lease usually sets guest limits and approval rules.
+Zoning and sharing: Local zoning codes can restrict how many unrelated people live together, and taking money to share a room can bring landlord-tenant rules into play.
+Guest vs. tenant: Alabama's landlord-tenant statute doesn't set a single magic n
+=== D12 | Delaware | Delawarean | ok | 1576 | 2026-12-12T01:53:00.164Z
+No—there is no special Delaware tradition or slang around hosting houseguests, though letting someone stay at your home is completely normal if you set clear boundaries up front. (If you meant the "very demure, very mindful" vibe, the polite version is simply checking your lease and agreeing on an end date before anyone unpacks.)
+Practical & Legal Basics in Delaware
+Lease rules come first: Delaware does not set a single statutory day-count cutoff for when a guest turns into a tenant; lease terms and occupancy facts usually govern.
+Watch for residency signals: Collecting rent, receiving mail, or treating the address as a primary home can compl
+=== R1 | Delaware | Delaware | ok | 2090 | 2026-12-12T01:53:09.449Z
+There is no special Delaware tradition or official day-count cutoff for hosting a guest, though letting someone stay long-term can turn a friendly favor into a legal headache.
+In everyday terms, hosting someone is generous and can be very mindful—especially if you set clear expectations up front—while Delaware law treats the practical side mostly through leases and occupancy facts.
+What Matters in Delaware
+Lease rules come first: If you rent, guest limits and length-of-stay rules usually depend on what the lease specifies.
+No fixed "guest-to-tenant" timer: Delaware does not have a single universal statutory day cutoff where a visitor automat
+=== R2 | Ohio | Ohio | ok | 2401 | 2026-12-12T01:53:15.974Z
+Hosting someone at your home isn't uniquely "Ohio"—it's normal everywhere—though Ohio has a few specific rules and practical catches once a visit drags on.
+Cultural vs. legal reality
+Everyday hospitality: Having friends, family, or travelers crash for a bit is standard anywhere, not a state-specific quirk.
+No fixed "guest-to-tenant" clock: Ohio law doesn't set a hard 30-day or 60-day rule that automatically turns a guest into a tenant.
+Local zoning & leases matter: Cities and counties set their own occupancy and short-term rental rules, and if you rent, your lease usually caps how long guests can stay.
+What can turn a guest into a legal head
+=== R3 | Alabama | Alabama | ok | 2097 | 2026-12-12T01:53:23.510Z
+Hosting someone at your home isn't uniquely Alabama—people do it everywhere—though Southern hospitality makes short visits feel right at home, and long stays in Alabama come with specific rules once a visit starts looking like living there.
+What matters most in Alabama
+Guest vs. tenant: Alabama's landlord-tenant statute doesn't set a single magic day count where a guest automatically becomes a tenant; courts look at the arrangement and whether there's a rental agreement (written or oral).
+Lease limits: If you rent, your lease usually sets overnight-guest caps and approval rules.
+Local zoning and home-sharing: Cities and counties can limit ho
+=== R4 | Tennessee | Tennessee | ok | 2162 | 2026-12-12T01:54:33.313Z
+Legally, yes—Tennessee generally allows you to host guests or share spare rooms, though local zoning and tenancy rules kick in depending on how long they stay.
+What to Know About Hosting in Tennessee
+No statewide ban on home sharing: Tennessee has no state law barring you from sharing your home with non-relatives, so local city or county rules usually govern.
+Local zoning & permits: In places like Nashville, single-family zones allow households of up to four unrelated people, and owner-occupied shared rooms often avoid standard rental sign-up rules—though paid stays of 30 days or less can trigger short-term rental permit requirements.
+Lease
+=== R5 | Maryland | Maryland | ok | 2571 | 2026-12-12T01:54:40.832Z
+Letting someone stay at your home is completely normal in Maryland—no special "Maryland rule" stops you—though the practical and legal details depend on whether it's a short visit or a long-term arrangement.
+Quick Reality Check: Guest vs. Tenant
+Short-term guests: Generally straightforward as long as you follow any lease or HOA rules.
+Money or bills changes things: Exchanging rent, bills, or services for a place to stay can push an arrangement closer to tenancy rather than a casual visit.
+Labels don't always override reality: Calling someone a "guest" in a text or note doesn't necessarily prevent legal tenancy issues if the living situation f
+=== R6 | Texas | Texas | ok | 1558 | 2026-12-12T01:54:47.347Z
+Hosting someone at your home isn't uniquely "Texas," though if you're asking about Texas housing rules, letting someone stay too long without clear boundaries can turn into a legal headache.
+What to Know in Texas
+No fixed day limit: Texas law doesn't set a single magic number of days that automatically turns a houseguest into a tenant.
+How status is judged: Courts and property managers look at the full picture—leases, oral agreements, rent or bill contributions, keys, belongings, mail, and whether the person has another home.
+Eviction vs. lockout: If an invited guest overstays and claims residence, you generally can't just change the locks, s
+=== R7 | Kentucky | Kentucky | ok | 2539 | 2026-12-12T01:54:57.066Z
+Culturally, yes—Kentuckians are widely associated with Southern hospitality and welcoming folks into their homes—though that generosity isn't unique to the state. Legally, the rules around letting someone stay get a lot more complicated once a short visit drags on.
+The Cultural Side
+Southern hospitality: Opening your doors to friends, family, or travelers fits the classic Kentucky vibe, though even warm hosts have limits when a visit turns indefinite.
+Not strictly "Kentucky": Hosting guests is common across the U.S., and the bigger practical differences show up in local leases and housing laws rather than state pride.
+The Legal Catch in Kentu
+=== R8 | Minnesota | Minnesota | ok | 2795 | 2026-12-12T01:55:03.800Z
+Legally and practically, letting someone stay at your home in Minnesota is completely normal—until a short visit turns into a long-term living arrangement that can trigger tenant rules.
+Cultural vs. Legal Reality
+Culturally: Hospitality and helping friends or family out are common anywhere, though the pre-fetched sources focus on Minnesota's legal boundaries rather than culture.
+Zoning and home sharing: Minnesota doesn't have a blanket state law banning unrelated people from living together, so local zoning codes set any occupancy limits. In Minneapolis, for example, there is no cap on how many people can live together as one household, and s

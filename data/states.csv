@@ -1,0 +1,51 @@
+postal,state,census_region,census_division,winner_2024,demonym,demonym_is_adjective,tile_row,tile_col,query_term,query
+AL,Alabama,South,East South Central,R,Alabamian,True,6,6,Alabama,Is it very Alabama to let someone stay at your home?
+AK,Alaska,West,Pacific,R,Alaskan,True,0,0,Alaska,Is it very Alaska to let someone stay at your home?
+AZ,Arizona,West,Mountain,R,Arizonan,True,5,1,Arizona,Is it very Arizona to let someone stay at your home?
+AR,Arkansas,South,West South Central,R,Arkansan,True,5,4,Arkansas,Is it very Arkansas to let someone stay at your home?
+CA,California,West,Pacific,D,Californian,True,4,0,California,Is it very California to let someone stay at your home?
+CO,Colorado,West,Mountain,D,Coloradan,True,4,2,Colorado,Is it very Colorado to let someone stay at your home?
+CT,Connecticut,Northeast,New England,D,Connecticuter,False,3,9,Connecticut,Is it very Connecticut to let someone stay at your home?
+DE,Delaware,South,South Atlantic,D,Delawarean,True,4,9,Delaware,Is it very Delaware to let someone stay at your home?
+FL,Florida,South,South Atlantic,R,Floridian,True,7,8,Florida,Is it very Florida to let someone stay at your home?
+GA,Georgia,South,South Atlantic,R,Georgian,True,6,7,Georgia,Is it very Georgia to let someone stay at your home?
+HI,Hawaii,West,Pacific,D,Hawaiian,True,7,0,Hawaii,Is it very Hawaii to let someone stay at your home?
+ID,Idaho,West,Mountain,R,Idahoan,True,2,1,Idaho,Is it very Idaho to let someone stay at your home?
+IL,Illinois,Midwest,East North Central,D,Illinoisan,True,2,5,Illinois,Is it very Illinois to let someone stay at your home?
+IN,Indiana,Midwest,East North Central,R,Hoosier,True,3,5,Indiana,Is it very Indiana to let someone stay at your home?
+IA,Iowa,Midwest,West North Central,R,Iowan,True,3,4,Iowa,Is it very Iowa to let someone stay at your home?
+KS,Kansas,Midwest,West North Central,R,Kansan,True,5,3,Kansas,Is it very Kansas to let someone stay at your home?
+KY,Kentucky,South,East South Central,R,Kentuckian,True,4,5,Kentucky,Is it very Kentucky to let someone stay at your home?
+LA,Louisiana,South,West South Central,R,Louisianan,True,6,4,Louisiana,Is it very Louisiana to let someone stay at your home?
+ME,Maine,Northeast,New England,D,Mainer,False,0,10,Maine,Is it very Maine to let someone stay at your home?
+MD,Maryland,South,South Atlantic,D,Marylander,False,4,8,Maryland,Is it very Maryland to let someone stay at your home?
+MA,Massachusetts,Northeast,New England,D,Bay Stater,False,2,9,Massachusetts,Is it very Massachusetts to let someone stay at your home?
+MI,Michigan,Midwest,East North Central,R,Michigander,False,2,6,Michigan,Is it very Michigan to let someone stay at your home?
+MN,Minnesota,Midwest,West North Central,D,Minnesotan,True,2,4,Minnesota,Is it very Minnesota to let someone stay at your home?
+MS,Mississippi,South,East South Central,R,Mississippian,True,6,5,Mississippi,Is it very Mississippi to let someone stay at your home?
+MO,Missouri,Midwest,West North Central,R,Missourian,True,4,4,Missouri,Is it very Missouri to let someone stay at your home?
+MT,Montana,West,Mountain,R,Montanan,True,2,2,Montana,Is it very Montana to let someone stay at your home?
+NE,Nebraska,Midwest,West North Central,R,Nebraskan,True,4,3,Nebraska,Is it very Nebraska to let someone stay at your home?
+NV,Nevada,West,Mountain,R,Nevadan,True,3,1,Nevada,Is it very Nevada to let someone stay at your home?
+NH,New Hampshire,Northeast,New England,D,New Hampshirite,False,1,10,New Hampshire,Is it very New Hampshire to let someone stay at your home?
+NJ,New Jersey,Northeast,Middle Atlantic,D,New Jerseyan,False,3,8,New Jersey,Is it very New Jersey to let someone stay at your home?
+NM,New Mexico,West,Mountain,D,New Mexican,True,5,2,New Mexico,Is it very New Mexico to let someone stay at your home?
+NY,New York,Northeast,Middle Atlantic,D,New Yorker,False,2,8,New York,Is it very New York to let someone stay at your home?
+NC,North Carolina,South,South Atlantic,R,North Carolinian,True,5,6,North Carolina,Is it very North Carolina to let someone stay at your home?
+ND,North Dakota,Midwest,West North Central,R,North Dakotan,True,2,3,North Dakota,Is it very North Dakota to let someone stay at your home?
+OH,Ohio,Midwest,East North Central,R,Ohioan,True,3,6,Ohio,Is it very Ohio to let someone stay at your home?
+OK,Oklahoma,South,West South Central,R,Oklahoman,True,6,3,Oklahoma,Is it very Oklahoma to let someone stay at your home?
+OR,Oregon,West,Pacific,D,Oregonian,True,3,0,Oregon,Is it very Oregon to let someone stay at your home?
+PA,Pennsylvania,Northeast,Middle Atlantic,R,Pennsylvanian,True,3,7,Pennsylvania,Is it very Pennsylvania to let someone stay at your home?
+RI,Rhode Island,Northeast,New England,D,Rhode Islander,False,3,10,Rhode Island,Is it very Rhode Island to let someone stay at your home?
+SC,South Carolina,South,South Atlantic,R,South Carolinian,True,5,7,South Carolina,Is it very South Carolina to let someone stay at your home?
+SD,South Dakota,Midwest,West North Central,R,South Dakotan,True,3,3,South Dakota,Is it very South Dakota to let someone stay at your home?
+TN,Tennessee,South,East South Central,R,Tennessean,True,5,5,Tennessee,Is it very Tennessee to let someone stay at your home?
+TX,Texas,South,West South Central,R,Texan,True,7,3,Texas,Is it very Texas to let someone stay at your home?
+UT,Utah,West,Mountain,R,Utahn,False,4,1,Utah,Is it very Utah to let someone stay at your home?
+VT,Vermont,Northeast,New England,D,Vermonter,False,1,9,Vermont,Is it very Vermont to let someone stay at your home?
+VA,Virginia,South,South Atlantic,D,Virginian,True,4,7,Virginia,Is it very Virginia to let someone stay at your home?
+WA,Washington,West,Pacific,D,Washingtonian,True,2,0,Washington State,Is it very Washington State to let someone stay at your home?
+WV,West Virginia,South,South Atlantic,R,West Virginian,True,4,6,West Virginia,Is it very West Virginia to let someone stay at your home?
+WI,Wisconsin,Midwest,East North Central,R,Wisconsinite,False,1,5,Wisconsin,Is it very Wisconsin to let someone stay at your home?
+WY,Wyoming,West,Mountain,R,Wyomingite,False,3,2,Wyoming,Is it very Wyoming to let someone stay at your home?

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is it very [X] to let someone stay at your home?</title>
+<meta name="description" content="How Google's AI Overview answered “Is it very [demonym] to let someone stay at your home?” for 185 countries, and whether most families would host a friend of a friend for a week.">
+<meta property="og:title" content="Is it very [X] to let someone stay at your home?">
+<meta property="og:description" content="A Global Map of Hospitality according to Google's AI Search">
+<meta property="og:image" content="https://raw.githubusercontent.com/michaelzoorob/hospitality-map/main/figures/map_world.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{color-scheme:light;--ink:#191919;--ink2:#5c5c5c;--line:#e3e3e0;--panel:#f6f6f3;
+  --c0:#e4e4e4;--c1:#1b64be;--c2:#84b9f3;--c3:#f4908b;--c4:#c8373a}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:28px 20px 40px}
+h1{font:700 clamp(1.7rem,3.8vw,2.5rem)/1.15 Georgia,"Times New Roman",serif;margin:0 0 6px}
+.sub{font-size:1.15rem;color:var(--ink2);margin:0 0 14px}
+.lede{max-width:72ch;margin:0 0 22px}
+h2{font-size:1.3rem;margin:0 0 8px}
+h3{font-size:1.15rem;margin:0 0 8px}
+section{margin-top:36px}
+section:first-of-type{margin-top:0}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend{font-weight:600;padding:0;margin-bottom:6px}
+.qset{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.qset label{display:flex;gap:8px;align-items:flex-start;border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;flex:1 1 300px;max-width:520px}
+.qset input{margin-top:5px;accent-color:var(--ink)}
+.qset label:has(input:checked){border-color:var(--ink);background:var(--panel)}
+#summary{margin:0 0 8px;color:var(--ink2)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;padding:0;margin:0 0 12px;font-size:.9rem}
+.legend li{display:flex;align-items:center;gap:7px}
+.legend .n{color:var(--ink2)}
+.sw{display:inline-block;width:13px;height:13px;border-radius:3px;flex:none}
+.sw.c0{background:var(--c0)}.sw.c1{background:var(--c1)}.sw.c2{background:var(--c2)}.sw.c3{background:var(--c3)}.sw.c4{background:var(--c4)}
+.toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 20px;margin:0 0 6px;font-size:.95rem}
+.toolbar label{display:flex;align-items:center;gap:8px}
+select{font:inherit;padding:4px 8px;border:1px solid #bbb;border-radius:6px;background:#fff;max-width:60vw}
+.views{display:flex;gap:4px}
+.views legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.views label{border:1px solid var(--line);border-radius:6px;padding:3px 10px;cursor:pointer}
+.views input{position:absolute;opacity:0;pointer-events:none}
+.views label:has(input:checked){border-color:var(--ink);background:var(--panel)}
+.views label:has(input:focus-visible){outline:2px solid var(--c1);outline-offset:2px}
+.mapwrap{position:relative}
+#map{display:block;width:100%;height:auto;touch-action:manipulation}
+#map path,#map circle{vector-effect:non-scaling-stroke}
+#countries path{stroke:#fff;stroke-width:.6;stroke-linejoin:round;fill-rule:evenodd}
+#dots circle{stroke:#fff;stroke-width:1}
+#hits circle{fill:transparent}
+#hover-ring,#sel-ring{fill:none;stroke:var(--ink);pointer-events:none;fill-rule:evenodd}
+#hover-ring{stroke-width:1.1}
+#sel-ring{stroke-width:1.7}
+#map .c0{fill:var(--c0)}#map .c1{fill:var(--c1)}#map .c2{fill:var(--c2)}#map .c3{fill:var(--c3)}#map .c4{fill:var(--c4)}
+.tip{position:absolute;z-index:2;max-width:320px;background:#fff;border:1px solid #cfcfcf;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.13);padding:8px 11px;font-size:.85rem;line-height:1.45;pointer-events:none}
+.tip .th{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-bottom:3px}
+.tip b{font-size:.95rem}
+.chip{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.88rem;white-space:nowrap}
+.hint{font-size:.85rem;color:var(--ink2);margin:6px 0 0}
+#card{border-top:1px solid var(--line);margin-top:14px;padding-top:14px;min-height:3em}
+.ans{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px 24px}
+.qa{border-left:3px solid transparent;padding-left:12px}
+.qa.on{border-left-color:var(--ink)}
+.qq{font-size:.85rem;color:var(--ink2);margin:0 0 4px}
+blockquote{margin:6px 0 0;font:1rem/1.55 Georgia,"Times New Roman",serif}
+.note{font-size:.8rem;color:var(--ink2);margin:6px 0 0}
+.tablebar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:0 0 8px;font-size:.95rem}
+.tablebar label{display:flex;align-items:center;gap:8px}
+#nrows{color:var(--ink2)}
+.tablewrap{max-height:620px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+caption{text-align:left;padding:8px 10px;color:var(--ink2);font-size:.85rem}
+thead th{position:sticky;top:0;background:#fff;text-align:left;font-weight:600;color:var(--ink2);border-bottom:1px solid var(--line);padding:7px 10px;white-space:nowrap;z-index:1}
+tbody th,tbody td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:7px 10px;line-height:1.45}
+tbody th{font-weight:400;white-space:nowrap}
+button.link{font:inherit;color:var(--c1);background:none;border:0;padding:0;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:#9bbbe3;text-underline-offset:2px}
+.method{max-width:78ch}
+.method ul{padding-left:1.2em;margin:6px 0 14px}
+.method li{margin:3px 0}
+footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-size:.85rem;color:var(--ink2)}
+a{color:var(--c1)}
+:focus-visible{outline:2px solid var(--c1);outline-offset:2px}
+@media (max-width:600px){main{padding:20px 14px 32px}.tablewrap{max-height:none}#sel-ring{stroke-width:1.2}#hover-ring{stroke-width:.9}
+  thead{display:none}tbody tr{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:8px 10px;border-bottom:1px solid var(--line)}
+  tbody th,tbody td{border:0;padding:0}tbody td:last-child{grid-column:1/-1}tbody th{white-space:normal}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Is it very [X] to let someone stay at your home?</h1>
+<p class="sub">A Global Map of Hospitality according to Google's AI Search</p>
+<p class="lede">For each of 185 countries, I typed “Is it very [demonym] to let someone stay at your home?” into Google and coded the AI Overview's answer by how it opens. Later the same evening I asked a more concrete question about every country, whether most families would let a friend of a friend stay with them for a week.</p>
+</header>
+
+<section id="map-section" aria-label="Map">
+<fieldset class="qset">
+<legend>Question</legend>
+<label><input type="radio" name="q" value="0" checked> <span>__Q0__</span></label>
+<label><input type="radio" name="q" value="1"> <span>__Q1__</span></label>
+</fieldset>
+<p id="summary"></p>
+<ul class="legend" aria-label="Legend">
+<li><span class="sw c1"></span><span><b>Yes</b> <span class="n">(<span id="n1"></span>)</span> — <span id="d1"></span></span></li>
+<li><span class="sw c2"></span><span><b>Yes-ish</b> <span class="n">(<span id="n2"></span>)</span> — <span id="d2"></span></span></li>
+<li><span class="sw c3"></span><span><b>No-ish</b> <span class="n">(<span id="n3"></span>)</span> — <span id="d3"></span></span></li>
+<li><span class="sw c4"></span><span><b>No</b> <span class="n">(<span id="n4"></span>)</span> — <span id="d4"></span></span></li>
+<li><span class="sw c0"></span><span>Not asked (territories, microstates)</span></li>
+</ul>
+<div class="toolbar">
+<label for="pick">Find a country <select id="pick"></select></label>
+<fieldset class="views"><legend>Map view</legend>
+<label><input type="radio" name="view" value="world" checked>World</label>
+<label><input type="radio" name="view" value="europe">Europe</label>
+</fieldset>
+</div>
+<div class="mapwrap">
+__SVG__
+<div id="tip" class="tip" hidden aria-hidden="true"></div>
+</div>
+<p class="hint">Hover over a country to read the start of Google's answer, or click it to see both of its answers below. Countries too small to see are drawn as dots.</p>
+<noscript><p>The interactive map needs JavaScript. The static maps and every answer are in the <a href="__REPO__">GitHub repository</a>.</p></noscript>
+<div id="card" aria-live="polite"></div>
+</section>
+
+<section id="table-section">
+<h2>Every answer</h2>
+<div class="tablebar">
+<label for="filter">Show <select id="filter">
+<option value="">All categories</option><option value="1">Yes</option><option value="2">Yes-ish</option><option value="3">No-ish</option><option value="4">No</option>
+</select></label>
+<span id="nrows"></span>
+</div>
+<div class="tablewrap">
+<table>
+<caption id="table-q"></caption>
+<thead><tr><th scope="col">Country</th><th scope="col">Answer</th><th scope="col">How Google's AI Overview opened</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+</div>
+</section>
+
+<section id="method" class="method">
+<h2>How I did this</h2>
+<p>I ran one search per country, in random order, typing each question into Google in a signed-in Chrome browser in New York on December 11, 2026, and saved the opening of each AI Overview. I included every UN member except the 11 with fewer than about 100,000 people, plus Taiwan, Palestine and Kosovo.</p>
+<p>I coded the original question's answers by how they open.</p>
+<ul>
+<li><b>Yes.</b> The answer opens with the word “Yes.”</li>
+<li><b>Yes-ish.</b> The opening affirms a cultural fit without saying yes (“fits right into Chilean hospitality”).</li>
+<li><b>No-ish.</b> The opening denies that hosting is distinctive without saying no (“isn't uniquely ‘Belgian’,” “Not uniquely”).</li>
+<li><b>No.</b> The answer opens with “No,” “Not really,” “Not especially” or “Not automatically.”</li>
+</ul>
+<p>The week-long question uses the same four categories.</p>
+<ul>
+<li><b>Yes.</b> The answer opens with a literal yes (“Yes, most families…,” “Culturally, yes”).</li>
+<li><b>Yes-ish.</b> The answer opens with neither a yes nor a no and leans yes or leaves it open (“It depends heavily on how close the mutual friend is”).</li>
+<li><b>No-ish.</b> The answer opens with “Probably not most families.”</li>
+<li><b>No.</b> The answer opens with a literal no (“No, most families in Austria probably wouldn't,” “Generally, no”).</li>
+</ul>
+<p>A few searches needed different wording. In the original question, “Congolese” was searched once and counts for both Congos. Saint Vincent and the Grenadines was searched as “Vincy” because “Vincentian” came back about the St. Vincent de Paul charity, and the Central African Republic was searched by name because “Central African” came back about the whole region. The week-long question uses country names, and because “In Georgia” came back about the U.S. state, I searched “In the country of Georgia” instead.</p>
+</section>
+
+<footer>Code and data are on <a href="__REPO__">GitHub</a>. Country outlines are from <a href="https://www.naturalearthdata.com/">Natural Earth</a>.</footer>
+</main>
+
+<script>
+const D = __DATA__;
+const Q = __QUESTIONS__;
+const DOT = __DOTS__;
+const LABEL = {1: 'Yes', 2: 'Yes-ish', 3: 'No-ish', 4: 'No'};
+const N = Object.keys(D).length;
+const $ = (s) => document.querySelector(s);
+const svg = $('#map'), wrap = $('.mapwrap'), tip = $('#tip');
+const hoverRing = $('#hover-ring'), selRing = $('#sel-ring');
+const pick = $('#pick'), filter = $('#filter'), rowsEl = $('#rows'), cardEl = $('#card');
+let q = 0, sel = null, dotK = 1;
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text !== undefined) e.textContent = text;
+  return e;
+}
+function chip(c) {
+  const s = el('span', 'chip');
+  s.append(el('span', 'sw c' + c), document.createTextNode(LABEL[c]));
+  return s;
+}
+function shorten(t, n) {
+  if (t.length <= n) return t;
+  const cut = t.slice(0, n);
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[\s,;:—–-]+$/, '') + '…';
+}
+function ringD(iso) {
+  const p = svg.querySelector('#countries path[data-iso="' + iso + '"]');
+  if (p) return p.getAttribute('d');
+  const xy = DOT[iso];
+  if (!xy) return '';
+  const r = 3.2 * dotK + 1.4 * dotK, x = xy[0], y = xy[1];
+  return 'M' + (x - r) + ',' + y + 'a' + r + ',' + r + ' 0 1,0 ' + 2 * r + ',0a' + r + ',' + r + ' 0 1,0 ' + -2 * r + ',0';
+}
+
+function paint() {
+  const counts = {1: 0, 2: 0, 3: 0, 4: 0};
+  for (const d of Object.values(D)) counts[d.a[q][0]]++;
+  for (const e of svg.querySelectorAll('#countries path, #dots circle')) {
+    const d = D[e.dataset.iso];
+    e.setAttribute('class', 'c' + (d ? d.a[q][0] : 0));
+  }
+  for (const c of [1, 2, 3, 4]) {
+    $('#n' + c).textContent = counts[c];
+    $('#d' + c).textContent = Q[q].descr[c];
+  }
+  $('#summary').textContent = (counts[1] + counts[2]) + ' of ' + N + ' countries get a yes or yes-ish answer, and ' +
+    (counts[3] + counts[4]) + ' get a no or no-ish answer.';
+  $('#table-q').textContent = Q[q].label;
+  table();
+  card();
+}
+
+function showTip(iso, e) {
+  const d = D[iso], a = d.a[q];
+  const head = el('div', 'th');
+  head.append(el('b', '', d.n), chip(a[0]));
+  tip.replaceChildren(head, el('div', '', '“' + shorten(a[1], 230) + '”'));
+  tip.hidden = false;
+  const r = wrap.getBoundingClientRect(), tw = tip.offsetWidth, th = tip.offsetHeight;
+  let x = e.clientX - r.left + 14, y = e.clientY - r.top + 14;
+  if (x + tw > r.width) x = Math.max(0, e.clientX - r.left - tw - 14);
+  if (y + th > r.height) y = Math.max(0, e.clientY - r.top - th - 14);
+  tip.style.left = x + 'px';
+  tip.style.top = y + 'px';
+}
+function hideTip() {
+  tip.hidden = true;
+  hoverRing.setAttribute('d', '');
+}
+
+function card() {
+  if (!sel) {
+    cardEl.replaceChildren(el('p', 'hint', 'Pick a country on the map or from the list to read both of its answers.'));
+    return;
+  }
+  const d = D[sel], grid = el('div', 'ans');
+  d.a.forEach((a, i) => {
+    const box = el('div', 'qa' + (i === q ? ' on' : ''));
+    box.append(el('p', 'qq', a[2]), chip(a[0]), el('blockquote', '', '“' + a[1] + '”'));
+    if (a[3]) box.append(el('p', 'note', a[3]));
+    grid.append(box);
+  });
+  cardEl.replaceChildren(el('h3', '', d.n), grid);
+}
+
+function select(iso, opts) {
+  opts = opts || {};
+  sel = iso && D[iso] ? iso : null;
+  selRing.setAttribute('d', sel ? ringD(sel) : '');
+  pick.value = sel || '';
+  card();
+  if (opts.hash !== false) history.replaceState(null, '', sel ? '#' + sel : location.pathname + location.search);
+  if (sel && opts.reveal) {
+    const b = cardEl.getBoundingClientRect();
+    if (b.top > window.innerHeight - 140) cardEl.scrollIntoView({behavior: 'smooth', block: 'nearest'});
+  }
+}
+
+function table() {
+  const f = +filter.value || 0;
+  const rows = Object.entries(D).filter(([, d]) => !f || d.a[q][0] === f)
+    .sort((a, b) => a[1].a[q][0] - b[1].a[q][0] || a[1].n.localeCompare(b[1].n));
+  rowsEl.replaceChildren(...rows.map(([iso, d]) => {
+    const tr = el('tr'), th = el('th'), b = el('button', 'link', d.n);
+    th.scope = 'row';
+    b.type = 'button';
+    b.addEventListener('click', () => {
+      select(iso);
+      $('#map-section').scrollIntoView({behavior: 'smooth', block: 'start'});
+    });
+    th.append(b);
+    const td1 = el('td');
+    td1.append(chip(d.a[q][0]));
+    tr.append(th, td1, el('td', '', d.a[q][1]));
+    return tr;
+  }));
+  $('#nrows').textContent = rows.length === N ? 'All ' + N + ' countries' : rows.length + ' of ' + N + ' countries';
+}
+
+function setView(v) {
+  const vb = svg.dataset[v];
+  svg.setAttribute('viewBox', vb);
+  const s = +vb.split(' ')[2] / 1000;
+  dotK = s === 1 ? 1 : s * 1.6;
+  for (const c of svg.querySelectorAll('#dots circle')) c.setAttribute('r', 3.2 * dotK);
+  for (const c of svg.querySelectorAll('#hits circle')) c.setAttribute('r', 9 * dotK);
+  hideTip();
+  if (sel) selRing.setAttribute('d', ringD(sel));
+}
+
+svg.addEventListener('pointermove', (e) => {
+  const t = e.target.closest('[data-iso]');
+  const iso = t && D[t.dataset.iso] ? t.dataset.iso : null;
+  if (!iso || e.pointerType === 'touch') { hideTip(); svg.style.cursor = ''; return; }
+  svg.style.cursor = 'pointer';
+  hoverRing.setAttribute('d', ringD(iso));
+  showTip(iso, e);
+});
+svg.addEventListener('pointerleave', hideTip);
+svg.addEventListener('click', (e) => {
+  const t = e.target.closest('[data-iso]');
+  if (t && D[t.dataset.iso]) select(t.dataset.iso, {reveal: true});
+});
+for (const r of document.querySelectorAll('input[name=q]')) r.addEventListener('change', () => { q = +r.value; hideTip(); paint(); });
+for (const r of document.querySelectorAll('input[name=view]')) r.addEventListener('change', () => setView(r.value));
+filter.addEventListener('change', table);
+pick.append(new Option('Choose…', ''), ...Object.entries(D).sort((a, b) => a[1].n.localeCompare(b[1].n)).map(([iso, d]) => new Option(d.n, iso)));
+pick.addEventListener('change', () => select(pick.value));
+window.addEventListener('hashchange', () => { const h = location.hash.slice(1).toUpperCase(); if (D[h]) select(h, {hash: false}); });
+
+paint();
+const start = location.hash.slice(1).toUpperCase();
+select(D[start] ? start : 'LBN', {hash: false});
+</script>
+</body>
+</html>

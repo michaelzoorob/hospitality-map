@@ -1,0 +1,5 @@
+income_group,n,% Yes,% Yes or Yes-ish,% No-ish or No,% flat No,No-side countries,grouping
+Low income,25,92.0,92.0,8.0,4.0,"Central African Republic, North Korea",income_group
+Lower middle income,47,91.0,100.0,0.0,0.0,,income_group
+Upper middle income,56,82.0,95.0,5.0,0.0,"South Africa, Argentina, China",income_group
+High income,57,32.0,54.0,46.0,18.0,"Canada, United States, Uruguay, Japan, Singapore, South Korea, Taiwan, Austria, Belgium, Czechia, Denmark, Estonia, Finland, France, Germany, Iceland, Latvia, Luxembourg, Netherlands, Norway, Slovenia, Spain, Sweden, Switzerland, United Kingdom, Australia",income_group

@@ -1,0 +1,23 @@
+un_subregion,n,% Yes,% Yes or Yes-ish,% No-ish or No,% flat No,No-side countries,grouping
+Northern Africa,6,100.0,100.0,0.0,0.0,,un_subregion
+Polynesia,2,100.0,100.0,0.0,0.0,,un_subregion
+Southern Asia,9,100.0,100.0,0.0,0.0,,un_subregion
+Western Asia,18,94.0,100.0,0.0,0.0,,un_subregion
+Melanesia,4,100.0,100.0,0.0,0.0,,un_subregion
+Micronesia,2,100.0,100.0,0.0,0.0,,un_subregion
+Eastern Africa,18,83.0,100.0,0.0,0.0,,un_subregion
+Central Asia,5,100.0,100.0,0.0,0.0,,un_subregion
+Central America,8,75.0,100.0,0.0,0.0,,un_subregion
+Caribbean,10,80.0,100.0,0.0,0.0,,un_subregion
+Western Africa,16,94.0,100.0,0.0,0.0,,un_subregion
+South-eastern Asia,11,64.0,91.0,9.0,9.0,Singapore,un_subregion
+Eastern Europe,10,40.0,90.0,10.0,10.0,Czechia,un_subregion
+Middle Africa,9,78.0,89.0,11.0,0.0,Central African Republic,un_subregion
+Southern Europe,13,69.0,85.0,15.0,0.0,"Slovenia, Spain",un_subregion
+South America,12,67.0,83.0,17.0,0.0,"Argentina, Uruguay",un_subregion
+Southern Africa,5,60.0,80.0,20.0,0.0,South Africa,un_subregion
+Australia and New Zealand,2,50.0,50.0,50.0,0.0,Australia,un_subregion
+Northern Europe,10,10.0,20.0,80.0,30.0,"Denmark, Estonia, Finland, Iceland, Latvia, Norway, Sweden, United Kingdom",un_subregion
+Eastern Asia,6,17.0,17.0,83.0,50.0,"China, Japan, North Korea, South Korea, Taiwan",un_subregion
+Northern America,2,0.0,0.0,100.0,0.0,"Canada, United States",un_subregion
+Western Europe,7,0.0,0.0,100.0,43.0,"Austria, Belgium, France, Germany, Luxembourg, Netherlands, Switzerland",un_subregion

@@ -1,0 +1,96 @@
+# Test-retest captures: a second draw of the same query for a stratified subset of 20 countries,
+# oversampling no-leaning and borderline answers. Same capture method and format as raw_results.txt.
+=== R1 | French | ok | 2137 | 2026-12-11T23:39:13.050Z
+Not uniquely—letting someone stay at your home is common in many cultures, though in France it comes with a mix of distinct social boundaries and practical rules.
+Cultural & Social Side
+Privacy matters: People in France often draw a sharper line between public socializing and private home life, so being invited to stay over usually signals closer ties (or a specific arrangement) rather than casual default hospitality.
+Everyday phrasing: You’ll hear ideas like dormir chez l’habitant (staying with
+=== R2 | Japanese | ok | 2348 | 2026-12-11T23:39:25.574Z
+Not really—at least not casually. In Japan, hosting people at home (especially overnight) is generally less routine than in many Western countries, though it still happens among close ties.
+Why it's less common
+Privacy and boundaries: Socializing often happens at cafés, restaurants, or izakayas rather than apartments, keeping home life private.
+Space and layout: Urban apartments are often compact (such as single-person 1R/1K layouts), making extra guests or spare bedding harder to manage.
+Lease 
+=== R3 | British | ok | 2266 | 2026-12-11T23:39:39.108Z
+Having someone stay at your home isn't uniquely British, though how it plays out culturally and legally has a few distinctly UK quirks.
+Hospitality norms: Offering tea and polite warmth to visitors is a familiar baseline in Britain, regardless of how long they stay. Some commenters on Quora—with multiple users sharing that view—frame it as standard politeness rather than a special signal to linger. 
+Politeness and boundaries: Cultural comparisons often paint British etiquette as giving guests sp
+=== R4 | Swiss | ok | 2231 | 2026-12-11T23:39:53.665Z
+Not especially—hosting is more conditional and boundary-driven in Switzerland than a blanket cultural reflex, though tenants generally have the legal right to have overnight guests.
+Cultural Vibe & Etiquette
+Privacy first: Casual invitations for acquaintances are less common; people often lean toward privacy and clear expectations.
+Defined roles: On a Reddit r/askswitzerland thread, one commenter noted that couch-surfing-style stays often assume guests are out during the day, while longer family
+=== R5 | Chinese | ok | 2417 | 2026-12-11T23:40:45.520Z
+Not uniquely—letting someone stay at your home is common in many cultures, and in Chinese households it comes with pretty specific boundaries. Traditional hospitality values warm, attentive care, yet everyday norms around overnight guests are often more selective than people expect.
+Who usually gets invited: Short overnight stays are most commonly reserved for close relatives and very good friends, while long stays or hosting acquaintances can feel awkward or out of bounds. On Quora, multiple us
+=== R6 | German | ok | 2342 | 2026-12-11T23:40:59.038Z
+Hosting someone at home isn't uniquely German, though the culture around it has distinct boundaries, traditions, and legal quirks.
+Cultural Vibe & Expectations
+Genuine invites, real boundaries: When Germans offer a place to stay, it's usually sincere—just don't take "Fühl dich ganz wie zu Hause" ("make yourself at home") completely literally.
+Quiet and routine matter: Guests are expected to respect personal space, household routines, and quiet hours.
+Traditional rooms & rent-free stays: Private 
+=== R7 | American | ok | 2661 | 2026-12-11T23:41:11.557Z
+Hosting someone at home isn't uniquely or stereotypically "American," and in practice it's becoming less common in the U.S. than it used to be. 
+While hospitality is part of everyday life for many people, American norms around overnight guests are mixed and heavily shaped by space, privacy, and etiquette:
+Hosting is shrinking: Combined survey data cited by Upworthy in October 2026 shows the share of Americans hosting friends or family at home at least monthly dropped from 42% in 1975 to 12% in 2
+=== R8 | Spanish | ok | 1653 | 2026-12-11T23:41:27.269Z
+Not uniquely "Spanish," though warm hospitality is a big cultural value across Spain and the wider Spanish-speaking world—how it plays out depends a lot on who the guest is. 
+Close friends and family: Hosting overnight guests is very common, especially for extended family, old friends, or people traveling from far away. Phrases like "mi casa es tu casa" capture that welcoming spirit, even if they're mostly expressions of warmth rather than an open-door policy for strangers.
+Casual acquaintances:
+=== R9 | Australian | ok | 2285 | 2026-12-11T23:42:23.559Z
+Letting someone stay at your home isn't uniquely Australian, though mateship and casual hospitality are big parts of the cultural mythos—and modern habits are a lot more mixed.
+Cultural vibes vs. everyday reality
+The stereotype: Australians like to picture themselves as laid-back hosts who'll throw a spare mattress down for a mate or traveler without blinking.
+Modern home socializing: Opinions on hosting at home are split. In a Reddit r/AskAnAustralian thread with mixed opinions, some commenters
+=== R10 | Canadian | ok | 2120 | 2026-12-11T23:42:37.845Z
+Letting someone stay at your home isn't uniquely or officially "Canadian," though hospitality and home-sharing are common there—just like in many other places.
+Culture & Attitudes
+Everyday hospitality: Having friends, family, or travelers crash for a bit is normal across North America, not a trademark of Canada.
+Home-sharing interest: Surveys on Canadian attitudes toward home-sharing show owners often cite helping students or young adults, companionship, pet care, and extra eyes on the house whi
+=== R11 | Danish | ok | 1899 | 2026-12-11T23:42:51.152Z
+It's a mixed bag—not uniquely or famously "Danish" as a national cliché, though hosting fits right into hygge (cozy togetherness at home) and Denmark has a strong home-sharing scene.
+Why it can feel Danish
+Hygge & home life: Danish culture centers a lot of social life around the home—long meals, drinks, and unwinding away from the outside rush.
+Sharing economy: Denmark has had an active short-term rental and home-sharing culture (including summerhouses), supported historically by policies meant 
+=== R12 | Dutch | ok | 2545 | 2026-12-11T23:43:06.448Z
+Letting someone stay at your home is normal in the Netherlands, though it usually comes with clearer boundaries, shorter stays, and more planning than people from some other cultures expect.
+What feels very Dutch about hosting
+Planned over spontaneous: Visits—including overnight stays—are typically scheduled ahead of time rather than happening on a whim.
+Short stays are the norm: A night or a weekend is common, and multi-week stays are less typical. There is even a well-known Dutch saying that g
+=== R13 | Italian | ok | 1544 | 2026-12-11T23:43:58.403Z
+Hosting someone at your home fits right into Italian hospitality culture, though it isn't an automatic rule for every situation.
+Warmth and readiness: Many Italians take pride in being a good host (il padrone or la padrona di casa) and often keep their homes ready for drop-ins or visits from close circles.
+Invitations aren't always literal: On Reddit r/askitaly, commenters expressed mixed opinions about how genuine invitations are—some said direct offers to stay can be heartfelt, while others fe
+=== R14 | Russian | ok | 2267 | 2026-12-11T23:44:11.930Z
+Hosting someone at your home isn't uniquely Russian, though strong hospitality is a well-known cultural norm in Russia—especially for close friends, family, and visitors who show respect for local customs.
+What makes hosting feel distinctively Russian usually shows up in the details rather than the act of opening your door:
+Food and reciprocity: Hosts commonly offer food or drinks right away, and guests are generally expected not to show up empty-handed.
+Home rituals: Taking off outdoor shoes at
+=== R15 | Israeli | ok | 1808 | 2026-12-11T23:44:24.455Z
+Letting someone stay at your home fits right into broader cultural and religious traditions around Israel, though it isn't uniquely Israeli.
+Broader regional norm: In a Reddit r/Israel thread, multiple users noted that welcoming visitors or even strangers into your home is widespread across the Middle East and Mediterranean, not just in Israel. 
+Jewish tradition (hachnasat orchim): Hosting travelers and guests is a major mitzvah in Judaism. According to Chabad.org's guide on welcoming guests, Ta
+=== R16 | Polish | ok | 2310 | 2026-12-11T23:44:38.984Z
+It fits a well-known cultural stereotype, though it’s not uniquely Polish—and in practice, Polish hospitality has limits. 
+Where the reputation comes from
+Strong host culture: Polish culture leans heavily into gościnność (hospitality), especially with family and close friends. Hosts are often famous for over-feeding guests and trying hard to make them comfortable. 
+A real catch with strangers: Inviting random tourists or acquaintances to crash overnight isn't automatic. In big cities, people ten
+=== R17 | Lebanese | ok | 1890 | 2026-12-11T23:45:31.129Z
+Yes, hosting someone in your home fits right into Lebanese culture, which treats hospitality as a point of pride and an honor.
+In everyday Lebanese social life, welcoming guests usually shows up in a few specific ways:
+Hosting as honor: Having a guest (dayf) over is viewed as a privilege, and hosts often try to do right by their company (mna3mil min 2imton).
+Food and togetherness: Meals stretch out, second servings are encouraged, and sharing bread and salt (sar fi bayna khibiz wo meleh) symboli
+=== R18 | Mexican | ok | 1442 | 2026-12-11T23:45:44.649Z
+Yes, hosting friends or family at home fits well with Mexican hospitality norms, though it's common across many cultures.
+In Mexican households, warmth and generosity often show up around the home—phrases like "mi casa es tu casa" reflect that mindset, and hosts frequently try to feed guests or cover basics without expecting payment. At the same time, real-world hosting depends on space, money, and how close you are. 
+Expectations around money: Hosts often resist taking cash from close friends o
+=== R19 | Indian | ok | 1992 | 2026-12-11T23:45:57.182Z
+Yes, hosting someone at your home is strongly rooted in Indian culture, though it isn't unique to India.
+In Indian households, welcoming overnight visitors—especially family, friends, or acquaintances—is often shaped by traditional norms around generosity: 
+The "Atithi Devo Bhava" ethos: The Sanskrit phrase translates roughly to "the guest is equivalent to God," framing hospitality as a moral and spiritual duty rather than a favor.
+Covering the basics: Hosts frequently try to feed guests well, h
+=== R20 | Brazilian | ok | 2052 | 2026-12-11T23:46:11.841Z
+Yes, opening your home to guests fits well with Brazilian hospitality, though hosting someone overnight depends a lot on trust, space, and how the invitation happens.
+Why It Feels "Very Brazilian"
+Communal family norms: Larger families and tighter living quarters often make households less rigid about privacy and more accustomed to sharing space.
+Warm, relaxed hosting: Everyday customs—like fica à vontade ("make yourself at home"), offering cafezinho (black coffee), and checking if guests have e

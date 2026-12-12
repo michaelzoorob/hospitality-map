@@ -1,0 +1,6 @@
+continent,n,% Yes,% Yes or Yes-ish,% No-ish or No,% flat No,No-side countries,grouping
+Africa,54,85.0,96.0,4.0,0.0,"Central African Republic, South Africa",continent
+Oceania,10,90.0,90.0,10.0,0.0,Australia,continent
+Asia,49,80.0,88.0,12.0,8.0,"China, Japan, North Korea, Singapore, South Korea, Taiwan",continent
+Americas,32,69.0,88.0,12.0,0.0,"Argentina, Canada, United States, Uruguay",continent
+Europe,40,35.0,55.0,45.0,18.0,"Austria, Belgium, Czechia, Denmark, Estonia, Finland, France, Germany, Iceland, Latvia, Luxembourg, Netherlands, Norway, Slovenia, Spain, Sweden, Switzerland, United Kingdom",continent

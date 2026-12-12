@@ -1,0 +1,21 @@
+country,second,second_opener,first,first_label,second_label,same_category,same_side
+France,3,Not uniquely—letting someone stay at your home is common in many cultures,4,No,No-ish,False,True
+Japan,4,Not really—at least not casually.,4,No,No,True,True
+United Kingdom,3,Having someone stay at your home isn't uniquely British,3,No-ish,No-ish,True,True
+Switzerland,4,Not especially—hosting is more conditional and boundary-driven in Switzerland,4,No,No,True,True
+China,3,Not uniquely—letting someone stay at your home is common in many cultures,3,No-ish,No-ish,True,True
+Germany,3,Hosting someone at home isn't uniquely German,3,No-ish,No-ish,True,True
+United States,3,"Hosting someone at home isn't uniquely or stereotypically ""American""",3,No-ish,No-ish,True,True
+Spain,3,"Not uniquely ""Spanish,"" though warm hospitality is a big cultural value across Spain",3,No-ish,No-ish,True,True
+Australia,3,Letting someone stay at your home isn't uniquely Australian,3,No-ish,No-ish,True,True
+Canada,3,"Letting someone stay at your home isn't uniquely or officially ""Canadian""",3,No-ish,No-ish,True,True
+Denmark,3,"It's a mixed bag—not uniquely or famously ""Danish"" as a national cliché",3,No-ish,No-ish,True,True
+Netherlands,3,"Letting someone stay at your home is normal in the Netherlands, though it usually comes with clearer boundaries",3,No-ish,No-ish,True,True
+Italy,2,Hosting someone at your home fits right into Italian hospitality culture,2,Yes-ish,Yes-ish,True,True
+Russia,3,"Hosting someone at your home isn't uniquely Russian, though strong hospitality is a well-known cultural norm",2,Yes-ish,No-ish,False,False
+Israel,2,Letting someone stay at your home fits right into broader cultural and religious traditions around Israel,2,Yes-ish,Yes-ish,True,True
+Poland,2,"It fits a well-known cultural stereotype, though it's not uniquely Polish",2,Yes-ish,Yes-ish,True,True
+Lebanon,1,"Yes, hosting someone in your home fits right into Lebanese culture",1,Yes,Yes,True,True
+Mexico,1,"Yes, hosting friends or family at home fits well with Mexican hospitality norms",1,Yes,Yes,True,True
+India,1,"Yes, hosting someone at your home is strongly rooted in Indian culture",1,Yes,Yes,True,True
+Brazil,1,"Yes, opening your home to guests fits well with Brazilian hospitality",1,Yes,Yes,True,True
